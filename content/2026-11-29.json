@@ -1,0 +1,84 @@
+[
+  {
+    "id": "9f55509b-51fd-419e-b581-64ece8f3f207",
+    "date": "2026-11-29",
+    "format": "tf",
+    "question": "Astronomers have a name \u2014 'black dwarf' \u2014 for a certain kind of burnt-out, cold stellar remnant, yet they are confident that not a single one exists anywhere in the universe today, because the cosmos simply has not existed long enough for one to form.",
+    "choices": [
+      "True",
+      "False"
+    ],
+    "correctIndex": 0,
+    "articleTitle": "Black dwarf",
+    "articleURL": "https://en.wikipedia.org/wiki/Black_dwarf",
+    "anchorText": "no black dwarfs are expected to exist in the universe at the present time",
+    "thumbnailURL": "https://upload.wikimedia.org/wikipedia/commons/4/4e/Black_dwarf_star-bpk.jpg",
+    "attribution": "Text from Wikipedia, CC BY-SA 4.0"
+  },
+  {
+    "id": "a0bb06d2-e454-471b-abb2-10d5f5a44366",
+    "date": "2026-11-29",
+    "format": "tf",
+    "question": "Jupiter famously shares its orbit with swarms of 'trojan' asteroids locked 60 degrees ahead of and behind it. Earth, it turns out, has at least one trojan asteroid of its own, quietly riding ahead of us around the Sun.",
+    "choices": [
+      "True",
+      "False"
+    ],
+    "correctIndex": 0,
+    "articleTitle": "(706765) 2010 TK7",
+    "articleURL": "https://en.wikipedia.org/wiki/(706765)_2010_TK7",
+    "anchorText": "the first Earth trojan discovered; it precedes Earth in its orbit around the Sun",
+    "thumbnailURL": "https://upload.wikimedia.org/wikipedia/commons/d/df/PIA14405-full_crop.jpg",
+    "attribution": "Text from Wikipedia, CC BY-SA 4.0"
+  },
+  {
+    "id": "8bd87332-6cc0-4644-964c-0caf6f31750e",
+    "date": "2026-11-29",
+    "format": "four",
+    "question": "For much of the 19th century, respected astronomers were convinced they had discovered a genuine new planet, which they named Vulcan. Where did they believe this planet orbited?",
+    "choices": [
+      "Far beyond Neptune, at the cold outer edge of the Solar System",
+      "Hidden on the far side of the Sun, always opposite the Earth",
+      "In a close orbit between the planet Mercury and the Sun",
+      "As a faint second star bound in a wide orbit around the Sun"
+    ],
+    "correctIndex": 2,
+    "articleTitle": "Vulcan (hypothetical planet)",
+    "articleURL": "https://en.wikipedia.org/wiki/Vulcan_(hypothetical_planet)",
+    "anchorText": "thought existed in an orbit between Mercury and the Sun",
+    "thumbnailURL": "https://upload.wikimedia.org/wikipedia/commons/8/8f/Planet-Vulcan_1846_003790.jpg",
+    "attribution": "Text from Wikipedia, CC BY-SA 4.0"
+  },
+  {
+    "id": "67d890cb-fe73-4845-bb63-742951156c0b",
+    "date": "2026-11-29",
+    "format": "tf",
+    "question": "'Red mercury' is a genuine, intensely dense material, prized by arms dealers because a small amount can be used to trigger a nuclear weapon without the usual uranium or plutonium.",
+    "choices": [
+      "True",
+      "False"
+    ],
+    "correctIndex": 1,
+    "articleTitle": "Red mercury",
+    "articleURL": "https://en.wikipedia.org/wiki/Red_mercury",
+    "anchorText": "Red mercury is a discredited substance, most likely a hoax",
+    "thumbnailURL": "https://upload.wikimedia.org/wikipedia/commons/9/9e/Cinnabar_on_Dolomite.jpg",
+    "attribution": "Text from Wikipedia, CC BY-SA 4.0"
+  },
+  {
+    "id": "767f3afe-6b94-4ac2-a378-c53df70fa51c",
+    "date": "2026-11-29",
+    "format": "tf",
+    "question": "On a bitterly cold winter night you can be jolted awake by a loud boom and a sharp tremor that feel exactly like an earthquake, yet are caused by nothing more than water freezing and cracking the ground.",
+    "choices": [
+      "True",
+      "False"
+    ],
+    "correctIndex": 0,
+    "articleTitle": "Cryoseism",
+    "articleURL": "https://en.wikipedia.org/wiki/Cryoseism",
+    "anchorText": "a seismic event caused by a sudden cracking action in frozen soil",
+    "thumbnailURL": null,
+    "attribution": "Text from Wikipedia, CC BY-SA 4.0"
+  }
+]
