@@ -1,0 +1,70 @@
+[
+  {
+    "id": "7e6c8ad6-f54e-4f5a-8fe8-d0a6650ffc66",
+    "date": "2026-11-30",
+    "format": "tf",
+    "question": "Saturn has two small moons, Janus and Epimetheus, that travel on almost exactly the same orbit. Every few years, as the inner one slowly catches up to the outer one, the pair effectively trade places and swap orbits.",
+    "choices": [
+      "True",
+      "False"
+    ],
+    "correctIndex": 0,
+    "articleTitle": "Epimetheus (moon)",
+    "articleURL": "https://en.wikipedia.org/wiki/Epimetheus_(moon)",
+    "anchorText": "the moons effectively swap orbits, never approaching closer than about",
+    "thumbnailURL": "https://upload.wikimedia.org/wikipedia/commons/2/24/PIA09813_Epimetheus_S._polar_region.jpg",
+    "attribution": "Text from Wikipedia, CC BY-SA 4.0"
+  },
+  {
+    "id": "832a154f-ab42-446b-a2bd-451d014fc935",
+    "date": "2026-11-30",
+    "format": "tf",
+    "question": "Neptune's Great Dark Spot \u2014 a storm system wide enough to swallow the Earth \u2014 has, much like Jupiter's Great Red Spot, churned on continuously for many centuries.",
+    "choices": [
+      "True",
+      "False"
+    ],
+    "correctIndex": 1,
+    "articleTitle": "Great Dark Spot",
+    "articleURL": "https://en.wikipedia.org/wiki/Great_Dark_Spot",
+    "anchorText": "forming and dissipating once every few years or so",
+    "thumbnailURL": "https://upload.wikimedia.org/wikipedia/commons/0/07/Neptune%27s_Great_Dark_Spot_colorcorrected.jpg",
+    "attribution": "Text from Wikipedia, CC BY-SA 4.0"
+  },
+  {
+    "id": "83a5ea48-8899-45ed-a195-a370476737bb",
+    "date": "2026-11-30",
+    "format": "four",
+    "question": "Hanny's Voorwerp is a vast, glowing cloud of gas drifting near a distant galaxy, famously spotted by a Dutch schoolteacher sifting through telescope images. What makes it glow?",
+    "choices": [
+      "Starlight scattering off an unusually dense cloud of cold cosmic dust",
+      "The lingering illumination from a quasar that has since switched off",
+      "A dense cluster of newly formed stars igniting deep inside the gas cloud",
+      "The slowly fading afterglow of a supernova that exploded there"
+    ],
+    "correctIndex": 1,
+    "articleTitle": "Hanny's Voorwerp",
+    "articleURL": "https://en.wikipedia.org/wiki/Hanny%27s_Voorwerp",
+    "anchorText": "an instance of an astronomical phenomenon called a quasar ionization echo",
+    "thumbnailURL": "https://upload.wikimedia.org/wikipedia/commons/8/8a/Hannys_voorwerp.jpg",
+    "attribution": "Text from Wikipedia, CC BY-SA 4.0"
+  },
+  {
+    "id": "3e93f967-f003-41b6-89b4-14b7bb166266",
+    "date": "2026-11-30",
+    "format": "four",
+    "question": "The rare, pink-skinned, deep-sea goblin shark catches its prey using a startling anatomical trick. What does it do?",
+    "choices": [
+      "It gives off a sudden blinding flash of bright light to stun prey",
+      "It generates a powerful suction by very rapidly expanding its throat",
+      "It delivers a sharp electric shock through its long, blade-like snout",
+      "It shoots its entire jaw forward out of its mouth to seize the prey"
+    ],
+    "correctIndex": 3,
+    "articleTitle": "Goblin shark",
+    "articleURL": "https://en.wikipedia.org/wiki/Goblin_shark",
+    "anchorText": "The jaws are very protrusible and can be extended almost to the end of the snout",
+    "thumbnailURL": "https://upload.wikimedia.org/wikipedia/commons/e/e4/Goblin_shark_%28Mitsukurina_owstoni%29.jpg",
+    "attribution": "Text from Wikipedia, CC BY-SA 4.0"
+  }
+]
