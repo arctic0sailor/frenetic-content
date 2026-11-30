@@ -1,0 +1,118 @@
+[
+  {
+    "id": "9b6e9ee5-c850-49fa-bf7e-9804d5744419",
+    "date": "2026-12-01",
+    "format": "tf",
+    "question": "Because the Moon is tidally locked to the Earth, always keeping the same face turned toward us, an observer on Earth can over time see only one exact half of the Moon's surface \u2014 50%, and never a sliver more.",
+    "choices": [
+      "True",
+      "False"
+    ],
+    "correctIndex": 1,
+    "articleTitle": "Libration",
+    "articleURL": "https://en.wikipedia.org/wiki/Libration",
+    "anchorText": "of the Moon's surface is seen from Earth because of libration",
+    "thumbnailURL": null,
+    "attribution": "Text from Wikipedia, CC BY-SA 4.0"
+  },
+  {
+    "id": "67acfc81-829e-4845-b98e-0062f6a4892c",
+    "date": "2026-12-01",
+    "format": "tf",
+    "question": "Astronomers have identified a class of dim, star-like objects \u2014 the coolest kind of 'brown dwarf,' called Y dwarfs \u2014 that can be cooler than the human body, with the very coldest giving off no visible light whatsoever.",
+    "choices": [
+      "True",
+      "False"
+    ],
+    "correctIndex": 0,
+    "articleTitle": "Y dwarf",
+    "articleURL": "https://en.wikipedia.org/wiki/Y_dwarf",
+    "anchorText": "emitting no visible light at all",
+    "thumbnailURL": "https://upload.wikimedia.org/wikipedia/commons/9/98/WISE_1828%2B2650_Brown_dwarf.jpg",
+    "attribution": "Text from Wikipedia, CC BY-SA 4.0"
+  },
+  {
+    "id": "bc9b2690-e5d0-42de-839a-9ae4f3ea30bc",
+    "date": "2026-12-01",
+    "format": "tf",
+    "question": "The Moon orbits Earth at roughly 60 Earth-radii out. Earth's atmosphere does not end far below that: its faint outermost layer, the geocorona, reaches outward to around 100 Earth-radii \u2014 so the Moon in fact orbits inside Earth's extended atmosphere.",
+    "choices": [
+      "True",
+      "False"
+    ],
+    "correctIndex": 0,
+    "articleTitle": "Geocorona",
+    "articleURL": "https://en.wikipedia.org/wiki/Geocorona",
+    "anchorText": "and probably up to about 100 Earth radii",
+    "thumbnailURL": "https://upload.wikimedia.org/wikipedia/commons/9/9e/Earth%E2%80%99s_geocorona_from_the_Moon.jpg",
+    "attribution": "Text from Wikipedia, CC BY-SA 4.0"
+  },
+  {
+    "id": "a3f6abaa-a263-447c-921b-a8ba6eba49bf",
+    "date": "2026-12-01",
+    "format": "four",
+    "question": "Almost every fish is cold-blooded, taking its body temperature from the surrounding water. In 2015 scientists identified the first fish known to be fully 'warm-blooded,' keeping its whole body warmer than the water around it. Which fish is it?",
+    "choices": [
+      "The great white shark",
+      "The Atlantic bluefin tuna",
+      "The broadbill swordfish",
+      "The opah, or moonfish"
+    ],
+    "correctIndex": 3,
+    "articleTitle": "Opah",
+    "articleURL": "https://en.wikipedia.org/wiki/Opah",
+    "anchorText": "the only fish known to exhibit whole body endothermy",
+    "thumbnailURL": "https://upload.wikimedia.org/wikipedia/commons/f/fd/Moonfish_600.jpg",
+    "attribution": "Text from Wikipedia, CC BY-SA 4.0"
+  },
+  {
+    "id": "796236ad-60e5-42e9-a6c8-372465dfaac4",
+    "date": "2026-12-01",
+    "format": "four",
+    "question": "Mongooses are famous for fighting and killing venomous cobras. How does a mongoose actually survive bites that would kill most mammals?",
+    "choices": [
+      "Its blood carries a natural antivenom that neutralises the toxin",
+      "It is simply too fast and agile ever to be bitten",
+      "Its nerve receptors are altered so the venom cannot latch on",
+      "Its thick, coarse fur keeps the fangs from reaching the skin"
+    ],
+    "correctIndex": 2,
+    "articleTitle": "Mongoose",
+    "articleURL": "https://en.wikipedia.org/wiki/Mongoose",
+    "anchorText": "mutations in the nicotinic acetylcholine receptor that protect against snake venom",
+    "thumbnailURL": "https://upload.wikimedia.org/wikipedia/commons/3/39/Mongoose_collection.png",
+    "attribution": "Text from Wikipedia, CC BY-SA 4.0"
+  },
+  {
+    "id": "85aebfe9-3f69-45d2-a755-d9c1b930b9ba",
+    "date": "2026-12-01",
+    "format": "tf",
+    "question": "The hero shrew of the Congo Basin has such a bizarrely reinforced, interlocking backbone that \u2014 as naturalists recorded on an expedition \u2014 a grown adult man can stand on the small animal and it walks away unharmed.",
+    "choices": [
+      "True",
+      "False"
+    ],
+    "correctIndex": 0,
+    "articleTitle": "Hero shrew",
+    "articleURL": "https://en.wikipedia.org/wiki/Hero_shrew",
+    "anchorText": "to bear a huge amount of weight on its back",
+    "thumbnailURL": "https://upload.wikimedia.org/wikipedia/commons/2/26/Scutisorex_somereni.jpg",
+    "attribution": "Text from Wikipedia, CC BY-SA 4.0"
+  },
+  {
+    "id": "9c3ce29d-d857-45b0-9962-c8df71154605",
+    "date": "2026-12-01",
+    "format": "tf",
+    "question": "Nuclear reactors are usually thought of as a 20th-century human invention. But around two billion years ago, a uranium deposit in what is now Gabon sustained natural nuclear fission chain reactions entirely on its own.",
+    "choices": [
+      "True",
+      "False"
+    ],
+    "correctIndex": 0,
+    "articleTitle": "Natural nuclear fission reactor",
+    "articleURL": "https://en.wikipedia.org/wiki/Natural_nuclear_fission_reactor",
+    "anchorText": "self-sustaining nuclear chain reactions occur through natural geological processes rather than human construction",
+    "thumbnailURL": null,
+    "attribution": "Text from Wikipedia, CC BY-SA 4.0"
+  }
+]
