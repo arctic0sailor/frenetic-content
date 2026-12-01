@@ -1,0 +1,152 @@
+[
+  {
+    "id": "669b3696-09c0-4636-8a1a-c4450ec46490",
+    "date": "2026-12-02",
+    "format": "four",
+    "question": "A remora, or 'suckerfish', clings to sharks and whales with the flat sucker on top of its head. Anatomically, that sucking disc is a modified version of what?",
+    "choices": [
+      "Its upper lip, fused into a gripping pad",
+      "A greatly enlarged gill cover",
+      "The fish's own first dorsal fin",
+      "A suction gland found in no other fish"
+    ],
+    "correctIndex": 2,
+    "articleTitle": "Remora",
+    "articleURL": "https://en.wikipedia.org/wiki/Remora",
+    "anchorText": "first dorsal fins take the form of a modified oval, sucker-like organ",
+    "thumbnailURL": "https://upload.wikimedia.org/wikipedia/commons/b/be/Remora_remora.jpg",
+    "attribution": "Text from Wikipedia, CC BY-SA 4.0"
+  },
+  {
+    "id": "8416d2d1-9c15-462e-a620-e6b1291e35df",
+    "date": "2026-12-02",
+    "format": "four",
+    "question": "A Pelton wheel is spun by a jet of water striking cups around its rim. It captures almost all of the water's energy when the rim moves at what speed, compared with the jet?",
+    "choices": [
+      "The same speed as the jet",
+      "Twice the speed of the jet",
+      "One-tenth the speed of the jet",
+      "Half the speed of the jet"
+    ],
+    "correctIndex": 3,
+    "articleTitle": "Pelton wheel",
+    "articleURL": "https://en.wikipedia.org/wiki/Pelton_wheel",
+    "anchorText": "when the rim ran at half the speed of the water jet",
+    "thumbnailURL": "https://upload.wikimedia.org/wikipedia/commons/d/d9/Peltonturbine-1.jpg",
+    "attribution": "Text from Wikipedia, CC BY-SA 4.0"
+  },
+  {
+    "id": "b93a02e1-e2b5-4ff5-ac0e-683804821b98",
+    "date": "2026-12-02",
+    "format": "four",
+    "question": "Remote Gough Island holds nearly all the world's Tristan albatrosses. An introduced animal is now eating the seabird chicks alive and may drive them extinct. Which animal?",
+    "choices": [
+      "Feral domestic cats",
+      "Brown rats from ships",
+      "Ordinary house mice",
+      "Red foxes let loose by sealers"
+    ],
+    "correctIndex": 2,
+    "articleTitle": "Gough Island",
+    "articleURL": "https://en.wikipedia.org/wiki/Gough_Island",
+    "anchorText": "predation by introduced house mice on seabird chicks is occurring at levels",
+    "thumbnailURL": "https://upload.wikimedia.org/wikipedia/commons/a/ae/Gough.png",
+    "attribution": "Text from Wikipedia, CC BY-SA 4.0"
+  },
+  {
+    "id": "ee4282b9-fa1f-49fc-a43b-ae9a06d002b3",
+    "date": "2026-12-02",
+    "format": "tf",
+    "question": "A few species of bee have given up flowers entirely: they feed on rotting meat and store it in the hive, producing what has been nicknamed 'meat honey'.",
+    "choices": [
+      "True",
+      "False"
+    ],
+    "correctIndex": 0,
+    "articleTitle": "Vulture bee",
+    "articleURL": "https://en.wikipedia.org/wiki/Vulture_bee",
+    "anchorText": "which feed on rotting meat, called carrion",
+    "thumbnailURL": "https://upload.wikimedia.org/wikipedia/commons/6/61/Trigona_crassipes.jpg",
+    "attribution": "Text from Wikipedia, CC BY-SA 4.0"
+  },
+  {
+    "id": "3815dfd4-8b8b-4f34-853f-a8d049f98020",
+    "date": "2026-12-02",
+    "format": "tf",
+    "question": "A solar sail is driven by the solar wind \u2014 the stream of charged particles blowing out from the Sun \u2014 much as a boat's sail is driven by the breeze.",
+    "choices": [
+      "True",
+      "False"
+    ],
+    "correctIndex": 1,
+    "articleTitle": "Solar sail",
+    "articleURL": "https://en.wikipedia.org/wiki/Solar_sail",
+    "anchorText": "using radiation pressure exerted by sunlight on large surfaces",
+    "thumbnailURL": "https://upload.wikimedia.org/wikipedia/commons/a/af/IKAROS_solar_sail.jpg",
+    "attribution": "Text from Wikipedia, CC BY-SA 4.0"
+  },
+  {
+    "id": "c5bf8e59-d952-481d-96f3-2f70fa98a0eb",
+    "date": "2026-12-02",
+    "format": "tf",
+    "question": "Back in the 1970s, some heart pacemakers were powered by a tiny nuclear battery sealed inside the patient's chest.",
+    "choices": [
+      "True",
+      "False"
+    ],
+    "correctIndex": 0,
+    "articleTitle": "Betavoltaic device",
+    "articleURL": "https://en.wikipedia.org/wiki/Betavoltaic_device",
+    "anchorText": "Some pacemakers in the 1970s used betavoltaics",
+    "thumbnailURL": null,
+    "attribution": "Text from Wikipedia, CC BY-SA 4.0"
+  },
+  {
+    "id": "26260874-21e4-4f5b-834f-5ae39c5da201",
+    "date": "2026-12-02",
+    "format": "tf",
+    "question": "Using nothing but a tightly focused beam of laser light, scientists can physically grab hold of a single living cell and move it around.",
+    "choices": [
+      "True",
+      "False"
+    ],
+    "correctIndex": 0,
+    "articleTitle": "Optical tweezers",
+    "articleURL": "https://en.wikipedia.org/wiki/Optical_tweezers",
+    "anchorText": "use a highly focused laser beam to hold and move microscopic and sub-microscopic objects",
+    "thumbnailURL": "https://upload.wikimedia.org/wikipedia/commons/b/b5/Silica_Nanosphere_in_Optical_Tweezer.jpg",
+    "attribution": "Text from Wikipedia, CC BY-SA 4.0"
+  },
+  {
+    "id": "a7dfc66f-6033-4492-9881-000e8a2368e6",
+    "date": "2026-12-02",
+    "format": "tf",
+    "question": "There is an island near Antarctica where ships can sail in through a gap in the ring and drop anchor inside the flooded crater of an active volcano.",
+    "choices": [
+      "True",
+      "False"
+    ],
+    "correctIndex": 0,
+    "articleTitle": "Deception Island",
+    "articleURL": "https://en.wikipedia.org/wiki/Deception_Island",
+    "anchorText": "This island is the caldera of an active volcano",
+    "thumbnailURL": "https://upload.wikimedia.org/wikipedia/commons/4/40/Deception_island.jpg",
+    "attribution": "Text from Wikipedia, CC BY-SA 4.0"
+  },
+  {
+    "id": "84adeec7-b229-42ff-87cf-e0804a69cd7a",
+    "date": "2026-12-02",
+    "format": "tf",
+    "question": "Austria's Eisriesenwelt, the largest ice cave in the world at over 40 km long, is lined with ice along its entire length.",
+    "choices": [
+      "True",
+      "False"
+    ],
+    "correctIndex": 1,
+    "articleTitle": "Eisriesenwelt",
+    "articleURL": "https://en.wikipedia.org/wiki/Eisriesenwelt",
+    "anchorText": "only the first kilometer, the area that tourists are allowed to visit, is covered in ice",
+    "thumbnailURL": "https://upload.wikimedia.org/wikipedia/commons/4/44/Eisriesenwelt_Werfen_Austria_02.jpg",
+    "attribution": "Text from Wikipedia, CC BY-SA 4.0"
+  }
+]
