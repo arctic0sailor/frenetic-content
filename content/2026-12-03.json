@@ -1,0 +1,84 @@
+[
+  {
+    "id": "adf4c86a-03ff-4650-b5b2-d1067c207baa",
+    "date": "2026-12-03",
+    "format": "four",
+    "question": "Spacecraft such as the International Space Station must survive debris striking them at many kilometres per second. How does the 'Whipple shield' that protects them actually work?",
+    "choices": [
+      "A single thick slab of solid steel plating simply absorbs the whole impact",
+      "A strong magnetic field bends the charged fragments safely away from the hull",
+      "A thin outer sheet, held a gap from the hull, shatters the particle first",
+      "A soft rubber gel layer flows back to seal up any hole that is punched"
+    ],
+    "correctIndex": 2,
+    "articleTitle": "Whipple shield",
+    "articleURL": "https://en.wikipedia.org/wiki/Whipple_shield",
+    "anchorText": "a relatively thin outer bumper spaced some distance from the main spacecraft wall",
+    "thumbnailURL": "https://upload.wikimedia.org/wikipedia/commons/9/97/WhippleShield.jpg",
+    "attribution": "Text from Wikipedia, CC BY-SA 4.0"
+  },
+  {
+    "id": "d93fd6ea-81cd-4dbc-812e-e5d0d794e800",
+    "date": "2026-12-03",
+    "format": "tf",
+    "question": "A steam locomotive's injector forces cold water into the high-pressure boiler using nothing but the boiler's own steam, with no moving mechanical pump at all. When first invented it struck engineers as almost a kind of perpetual motion.",
+    "choices": [
+      "True",
+      "False"
+    ],
+    "correctIndex": 0,
+    "articleTitle": "Injector",
+    "articleURL": "https://en.wikipedia.org/wiki/Injector",
+    "anchorText": "deliver cold water to a boiler against its own pressure",
+    "thumbnailURL": null,
+    "attribution": "Text from Wikipedia, CC BY-SA 4.0"
+  },
+  {
+    "id": "d06b7e48-ac90-4cbd-bc16-2856bde35331",
+    "date": "2026-12-03",
+    "format": "tf",
+    "question": "A Faraday cage can shield whatever is inside it from radio waves and even lightning, yet a magnetic compass placed inside one will still point north and work normally.",
+    "choices": [
+      "True",
+      "False"
+    ],
+    "correctIndex": 0,
+    "articleTitle": "Faraday cage",
+    "articleURL": "https://en.wikipedia.org/wiki/Faraday_cage",
+    "anchorText": "a compass will still work inside one",
+    "thumbnailURL": "https://upload.wikimedia.org/wikipedia/commons/c/c0/Cage_de_Faraday.jpg",
+    "attribution": "Text from Wikipedia, CC BY-SA 4.0"
+  },
+  {
+    "id": "a97cd334-2d74-4ee4-ab9b-747c89d21222",
+    "date": "2026-12-03",
+    "format": "tf",
+    "question": "In principle the most buoyant airship imaginable would be filled not with helium or hydrogen but with nothing at all \u2014 a vacuum \u2014 the only catch being that no hull is both strong and light enough to keep it from being crushed.",
+    "choices": [
+      "True",
+      "False"
+    ],
+    "correctIndex": 0,
+    "articleTitle": "Vacuum airship",
+    "articleURL": "https://en.wikipedia.org/wiki/Vacuum_airship",
+    "anchorText": "This would be the ultimate expression of lifting power per volume displaced",
+    "thumbnailURL": "https://upload.wikimedia.org/wikipedia/commons/5/52/Flying_boat.png",
+    "attribution": "Text from Wikipedia, CC BY-SA 4.0"
+  },
+  {
+    "id": "c6395f4a-539c-4aef-a4cb-343f3583abbe",
+    "date": "2026-12-03",
+    "format": "tf",
+    "question": "The word 'emoji' comes from the English word 'emotion', a nod to the feelings these little pictures are used to convey.",
+    "choices": [
+      "True",
+      "False"
+    ],
+    "correctIndex": 1,
+    "articleTitle": "Emoji",
+    "articleURL": "https://en.wikipedia.org/wiki/Emoji",
+    "anchorText": "the resemblance to the English words emotion and emoticon is purely coincidental",
+    "thumbnailURL": null,
+    "attribution": "Text from Wikipedia, CC BY-SA 4.0"
+  }
+]
