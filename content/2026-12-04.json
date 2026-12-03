@@ -1,0 +1,102 @@
+[
+  {
+    "id": "8feb2ae6-f910-4164-bc0a-dea1155fecee",
+    "date": "2026-12-04",
+    "format": "four",
+    "question": "The Salton Sea is the largest lake in the US state of California. How did this lake come into existence in the early 1900s?",
+    "choices": [
+      "A violent earthquake along the San Andreas Fault dropped the valley floor below the sea",
+      "Floodwater burst through an irrigation canal and poured into the basin for two years",
+      "A large concrete dam was built across a desert river, deliberately flooding the valley",
+      "Rising seas breached a coastal barrier, letting the Pacific Ocean spill inland"
+    ],
+    "correctIndex": 1,
+    "articleTitle": "Salton Sea",
+    "articleURL": "https://en.wikipedia.org/wiki/Salton_Sea",
+    "anchorText": "Water from spring floods broke through a canal head-gate",
+    "thumbnailURL": "https://upload.wikimedia.org/wikipedia/commons/a/ae/ISS021-E-8254_-_View_of_California.jpg",
+    "attribution": "Text from Wikipedia, CC BY-SA 4.0"
+  },
+  {
+    "id": "c6b0364c-4285-4767-b159-93cd93dd8fa8",
+    "date": "2026-12-04",
+    "format": "four",
+    "question": "India's Loktak Lake is covered by drifting masses of vegetation and soil known as phumdis. Resting on them is what unique thing?",
+    "choices": [
+      "The world's only lake-top airport, built on a reinforced floating platform",
+      "The world's largest breeding colony of lake-dwelling flamingos",
+      "The world's only floating national park, protecting an endangered deer",
+      "The world's only town whose houses all stand on rafts of woven reed"
+    ],
+    "correctIndex": 2,
+    "articleTitle": "Loktak Lake",
+    "articleURL": "https://en.wikipedia.org/wiki/Loktak_Lake",
+    "anchorText": "the only floating national park in the world",
+    "thumbnailURL": "https://upload.wikimedia.org/wikipedia/commons/e/e9/The_Loktak_Lake.jpg",
+    "attribution": "Text from Wikipedia, CC BY-SA 4.0"
+  },
+  {
+    "id": "23b6dd53-1f59-46aa-b900-cab7252c4cda",
+    "date": "2026-12-04",
+    "format": "tf",
+    "question": "Brazil's Len\u00e7\u00f3is Maranhenses is a vast expanse of towering white sand dunes rolling to the horizon \u2014 which makes it, by definition, one of the world's largest coastal deserts.",
+    "choices": [
+      "True",
+      "False"
+    ],
+    "correctIndex": 1,
+    "articleTitle": "Len\u00e7\u00f3is Maranhenses National Park",
+    "articleURL": "https://en.wikipedia.org/wiki/Len%C3%A7%C3%B3is_Maranhenses_National_Park",
+    "anchorText": "While much of the park has the appearance of a desert",
+    "thumbnailURL": "https://upload.wikimedia.org/wikipedia/commons/a/a7/Len%C3%A7%C3%B3is_Maranhenses_2018.jpg",
+    "attribution": "Text from Wikipedia, CC BY-SA 4.0"
+  },
+  {
+    "id": "0cbe18ee-fd1d-4017-aa6a-a24e7394a6b1",
+    "date": "2026-12-04",
+    "format": "tf",
+    "question": "Of all the territories of the United States, the only one that is legally 'incorporated' \u2014 treated as an integral part of the country, like the fifty states \u2014 is not Puerto Rico or Guam, but a tiny, uninhabited Pacific atoll.",
+    "choices": [
+      "True",
+      "False"
+    ],
+    "correctIndex": 0,
+    "articleTitle": "Palmyra Atoll",
+    "articleURL": "https://en.wikipedia.org/wiki/Palmyra_Atoll",
+    "anchorText": "the only officially incorporated territory in the Union",
+    "thumbnailURL": "https://upload.wikimedia.org/wikipedia/commons/d/d3/Palmyra_Atoll_Visitor_Access_Map.jpg",
+    "attribution": "Text from Wikipedia, CC BY-SA 4.0"
+  },
+  {
+    "id": "2744ec15-e2e4-4c32-af05-04660984ab84",
+    "date": "2026-12-04",
+    "format": "tf",
+    "question": "There is a rare inherited form of dwarfism whose sufferers almost never develop cancer or type 2 diabetes, which has made them a focus of research into ageing.",
+    "choices": [
+      "True",
+      "False"
+    ],
+    "correctIndex": 0,
+    "articleTitle": "Laron syndrome",
+    "articleURL": "https://en.wikipedia.org/wiki/Laron_syndrome",
+    "anchorText": "people with Laron syndrome have a reduced risk of developing cancer and diabetes",
+    "thumbnailURL": null,
+    "attribution": "Text from Wikipedia, CC BY-SA 4.0"
+  },
+  {
+    "id": "c1f72382-18dd-42c1-9f5e-1841502724f7",
+    "date": "2026-12-04",
+    "format": "tf",
+    "question": "There is a real medical condition in which one half of a person's face suddenly flushes bright red and sweats while the other half stays pale and dry, split almost down the middle.",
+    "choices": [
+      "True",
+      "False"
+    ],
+    "correctIndex": 0,
+    "articleTitle": "Harlequin syndrome",
+    "articleURL": "https://en.wikipedia.org/wiki/Harlequin_syndrome",
+    "anchorText": "unilateral flushing and sweating of the face, neck, and upper chest",
+    "thumbnailURL": "https://upload.wikimedia.org/wikipedia/commons/6/68/Harlequin_syndrome.jpg",
+    "attribution": "Text from Wikipedia, CC BY-SA 4.0"
+  }
+]
