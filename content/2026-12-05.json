@@ -1,0 +1,86 @@
+[
+  {
+    "id": "5a8c8405-5ce9-42a8-9821-ced55b5e034d",
+    "date": "2026-12-05",
+    "format": "four",
+    "question": "The 'inscribed square problem' asks a deceptively simple question: does every closed loop drawn in the plane (however wiggly) contain four points that form a perfect square? What is the answer?",
+    "choices": [
+      "Yes \u2014 this was proven true for every such curve more than a century ago",
+      "No \u2014 mathematicians found a specific wiggly loop that contains no inscribed square",
+      "The question was eventually shown to be ill-posed and quietly abandoned",
+      "It is still an unsolved problem in the general case, more than a century later"
+    ],
+    "correctIndex": 3,
+    "articleTitle": "Inscribed square problem",
+    "articleURL": "https://en.wikipedia.org/wiki/Inscribed_square_problem",
+    "anchorText": "The general case remains open",
+    "thumbnailURL": null,
+    "attribution": "Text from Wikipedia, CC BY-SA 4.0"
+  },
+  {
+    "id": "5fb3435a-bb1e-49ce-bef4-f68d97340e28",
+    "date": "2026-12-05",
+    "format": "tf",
+    "question": "Mathematicians regard the number zero as a special case that is considered to be neither even nor odd.",
+    "choices": [
+      "True",
+      "False"
+    ],
+    "correctIndex": 1,
+    "articleTitle": "Parity of zero",
+    "articleURL": "https://en.wikipedia.org/wiki/Parity_of_zero",
+    "anchorText": "In mathematics, zero is an even number",
+    "thumbnailURL": null,
+    "attribution": "Text from Wikipedia, CC BY-SA 4.0"
+  },
+  {
+    "id": "ae4f21b6-7a37-4114-9c44-0b91267f53f2",
+    "date": "2026-12-05",
+    "format": "tf",
+    "question": "There is a specific, perfectly well-defined real number (known as Chaitin's constant) whose digits are impossible to work out \u2014 no algorithm can ever compute them.",
+    "choices": [
+      "True",
+      "False"
+    ],
+    "correctIndex": 0,
+    "articleTitle": "Chaitin's constant",
+    "articleURL": "https://en.wikipedia.org/wiki/Chaitin%27s_constant",
+    "anchorText": "there is no algorithm to compute its digits",
+    "thumbnailURL": null,
+    "attribution": "Text from Wikipedia, CC BY-SA 4.0"
+  },
+  {
+    "id": "3a25afca-db29-41b3-93b9-677c7225f3a0",
+    "date": "2026-12-05",
+    "format": "four",
+    "question": "Misophonia is a recognised disorder of sound tolerance. What is its defining feature?",
+    "choices": [
+      "A painful oversensitivity to almost any sound that is sufficiently loud or sharp",
+      "Hearing fragments of music or voices that are not actually present at all",
+      "A slow but permanent decline of the hearing in both of the ears",
+      "Intense anger or disgust set off by specific small sounds, such as chewing"
+    ],
+    "correctIndex": 3,
+    "articleTitle": "Misophonia",
+    "articleURL": "https://en.wikipedia.org/wiki/Misophonia",
+    "anchorText": "most notably anger, extreme irritation, disgust, anxiety, and sometimes rage",
+    "thumbnailURL": "https://upload.wikimedia.org/wikipedia/commons/4/49/Kumar2017_Figure2A_AIC_BOLD.png",
+    "attribution": "Text from Wikipedia, CC BY-SA 4.0"
+  },
+  {
+    "id": "1bee4b7d-a1d4-415a-9af5-8bd57d2c780f",
+    "date": "2026-12-05",
+    "format": "tf",
+    "question": "If you fix your gaze steadily on a single point, an unchanging shape or patch of colour off to the side of your vision will gradually fade and vanish from your awareness.",
+    "choices": [
+      "True",
+      "False"
+    ],
+    "correctIndex": 0,
+    "articleTitle": "Troxler's fading",
+    "articleURL": "https://en.wikipedia.org/wiki/Troxler%27s_fading",
+    "anchorText": "an unchanging stimulus away from the fixation point will fade away and disappear",
+    "thumbnailURL": null,
+    "attribution": "Text from Wikipedia, CC BY-SA 4.0"
+  }
+]
