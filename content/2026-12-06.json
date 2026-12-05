@@ -1,0 +1,104 @@
+[
+  {
+    "id": "7f90277a-6dce-4fcf-8828-d13bca3bb135",
+    "date": "2026-12-06",
+    "format": "four",
+    "question": "Brocard's problem looks for whole numbers n where n! + 1 (one more than the factorial) is a perfect square. How many such numbers are known, and is the list thought to be complete?",
+    "choices": [
+      "Infinitely many are known, scattered among the larger numbers as you go up",
+      "None are known at all, and most mathematicians expect none will ever be found",
+      "Exactly three are known (n = 4, 5, 7), but nobody knows whether any others exist",
+      "Exactly three are known (n = 4, 5, 7), and it has been proven those are the only ones"
+    ],
+    "correctIndex": 2,
+    "articleTitle": "Brocard's problem",
+    "articleURL": "https://en.wikipedia.org/wiki/Brocard%27s_problem",
+    "anchorText": "it is not known whether there are any more",
+    "thumbnailURL": null,
+    "attribution": "Text from Wikipedia, CC BY-SA 4.0"
+  },
+  {
+    "id": "21c2203a-6a71-49d8-b8fd-b5cfd00af094",
+    "date": "2026-12-06",
+    "format": "tf",
+    "question": "Mathematicians proved long ago that there is always at least one prime number between any two consecutive perfect squares \u2014 for instance, between 25 and 36.",
+    "choices": [
+      "True",
+      "False"
+    ],
+    "correctIndex": 1,
+    "articleTitle": "Legendre's conjecture",
+    "articleURL": "https://en.wikipedia.org/wiki/Legendre%27s_conjecture",
+    "anchorText": "is one of many open problems on the spacing of prime numbers",
+    "thumbnailURL": null,
+    "attribution": "Text from Wikipedia, CC BY-SA 4.0"
+  },
+  {
+    "id": "3434cfa2-d9a3-4cb3-b150-45119729128b",
+    "date": "2026-12-06",
+    "format": "tf",
+    "question": "One of the very simplest possible rules for updating a row of cells produces patterns so random-looking that the output has actually been used as a random-number generator in real mathematical software.",
+    "choices": [
+      "True",
+      "False"
+    ],
+    "correctIndex": 0,
+    "articleTitle": "Rule 30",
+    "articleURL": "https://en.wikipedia.org/wiki/Rule_30",
+    "anchorText": "used as a random number generator in Mathematica",
+    "thumbnailURL": "https://upload.wikimedia.org/wikipedia/commons/7/7d/Textile_cone.JPG",
+    "attribution": "Text from Wikipedia, CC BY-SA 4.0"
+  },
+  {
+    "id": "ab282f6f-e81f-44f1-b9b2-21a847e67efc",
+    "date": "2026-12-06",
+    "format": "four",
+    "question": "Nodding disease, a mysterious illness that strikes children in parts of East Africa, is named for a distinctive kind of seizure. What characteristically sets off these 'nodding' episodes?",
+    "choices": [
+      "Loud, sudden noises such as a hand-clap near the child",
+      "Bright, flashing lights, as with some other forms of epilepsy",
+      "Standing up too quickly after sitting or lying down",
+      "The sight of familiar food, or a drop in temperature"
+    ],
+    "correctIndex": 3,
+    "articleTitle": "Nodding disease",
+    "articleURL": "https://en.wikipedia.org/wiki/Nodding_disease",
+    "anchorText": "which often begins with the sight of food or dropping temperatures",
+    "thumbnailURL": null,
+    "attribution": "Text from Wikipedia, CC BY-SA 4.0"
+  },
+  {
+    "id": "1522e93a-e044-4f5a-9259-5c9be438eb74",
+    "date": "2026-12-06",
+    "format": "tf",
+    "question": "Some experimental treatments for autoimmune and allergic diseases work by deliberately infecting the patient with living parasitic worms.",
+    "choices": [
+      "True",
+      "False"
+    ],
+    "correctIndex": 0,
+    "articleTitle": "Helminthic therapy",
+    "articleURL": "https://en.wikipedia.org/wiki/Helminthic_therapy",
+    "anchorText": "deliberate infestation with a helminth or with the eggs of a helminth",
+    "thumbnailURL": "https://upload.wikimedia.org/wikipedia/commons/a/a4/Necator_Americanus_L3_x1000_12-2007.jpg",
+    "attribution": "Text from Wikipedia, CC BY-SA 4.0"
+  },
+  {
+    "id": "03701c43-04bd-413a-ac61-7eeffcbb233b",
+    "date": "2026-12-06",
+    "format": "four",
+    "question": "Xenon is a noble gas \u2014 chemically aloof, and best known for bright flash-lamps and as a propellant in spacecraft ion thrusters. It also has a surprising use in medicine. What is it?",
+    "choices": [
+      "A gas used to sterilise surgical instruments between operations",
+      "A general anaesthetic that can put patients under for surgery",
+      "An inhaled remedy that reliably cures the common cold",
+      "An injected antidote that reverses carbon-monoxide poisoning"
+    ],
+    "correctIndex": 1,
+    "articleTitle": "Xenon",
+    "articleURL": "https://en.wikipedia.org/wiki/Xenon",
+    "anchorText": "and as a general anesthetic",
+    "thumbnailURL": "https://upload.wikimedia.org/wikipedia/commons/d/d7/Xenon_discharge_tube.jpg",
+    "attribution": "Text from Wikipedia, CC BY-SA 4.0"
+  }
+]
