@@ -1,0 +1,116 @@
+[
+  {
+    "id": "6a193de0-92f0-4497-9427-b2f6695ca3ac",
+    "date": "2026-12-07",
+    "format": "tf",
+    "question": "Any flat shape with straight edges \u2014 even a five-pointed star or a complicated many-sided polygon \u2014 can be cut out of a single sheet of paper with one straight scissor cut, as long as you fold the paper the right way first.",
+    "choices": [
+      "True",
+      "False"
+    ],
+    "correctIndex": 0,
+    "articleTitle": "Fold-and-cut theorem",
+    "articleURL": "https://en.wikipedia.org/wiki/Fold-and-cut_theorem",
+    "anchorText": "by folding it flat and making a single straight complete cut",
+    "thumbnailURL": null,
+    "attribution": "Text from Wikipedia, CC BY-SA 4.0"
+  },
+  {
+    "id": "05c22bd9-0da6-46e1-9e54-3e6e4e6cdb3c",
+    "date": "2026-12-07",
+    "format": "tf",
+    "question": "Transcendental numbers such as \u03c0 and e are usually thought of as rare mathematical exotica. In fact, in a precise sense almost every real number is transcendental \u2014 it is the familiar numbers, like roots of simple equations, that are the rare exceptions.",
+    "choices": [
+      "True",
+      "False"
+    ],
+    "correctIndex": 0,
+    "articleTitle": "Transcendental number",
+    "articleURL": "https://en.wikipedia.org/wiki/Transcendental_number",
+    "anchorText": "almost all real and complex numbers are transcendental",
+    "thumbnailURL": null,
+    "attribution": "Text from Wikipedia, CC BY-SA 4.0"
+  },
+  {
+    "id": "d3de9f70-2b87-4fe8-8bb2-d6e2be4ced2d",
+    "date": "2026-12-07",
+    "format": "tf",
+    "question": "'Nicolas Bourbaki', the author of an enormously influential series of 20th-century advanced mathematics textbooks, was a brilliant and famously reclusive French mathematician who shunned public attention.",
+    "choices": [
+      "True",
+      "False"
+    ],
+    "correctIndex": 1,
+    "articleTitle": "Nicolas Bourbaki",
+    "articleURL": "https://en.wikipedia.org/wiki/Nicolas_Bourbaki",
+    "anchorText": "is the collective pseudonym of a group of mathematicians",
+    "thumbnailURL": null,
+    "attribution": "Text from Wikipedia, CC BY-SA 4.0"
+  },
+  {
+    "id": "e03b4183-1c65-4729-a902-c3ed8ac0f1ac",
+    "date": "2026-12-07",
+    "format": "two",
+    "question": "The oldest known realistic depiction of the night sky \u2014 showing the Sun or moon, a crescent, and stars including a cluster read as the Pleiades \u2014 comes from...",
+    "choices": [
+      "Bronze Age central Europe, in present-day Germany",
+      "Ancient Egypt, from a pharaoh's tomb"
+    ],
+    "correctIndex": 0,
+    "articleTitle": "Nebra sky disc",
+    "articleURL": "https://en.wikipedia.org/wiki/Nebra_sky_disc",
+    "anchorText": "the oldest concrete depiction of astronomical phenomena",
+    "thumbnailURL": "https://upload.wikimedia.org/wikipedia/commons/e/e9/Nebra_disc_1.jpg",
+    "attribution": "Text from Wikipedia, CC BY-SA 4.0"
+  },
+  {
+    "id": "c71a5d61-d941-417b-ad36-64c3ca8273fd",
+    "date": "2026-12-07",
+    "format": "tf",
+    "question": "Researchers have managed to turn ordinary wood transparent \u2014 see-through like glass, yet tougher and shatterproof \u2014 by chemically stripping out one of its components and filling the remaining structure with a clear polymer.",
+    "choices": [
+      "True",
+      "False"
+    ],
+    "correctIndex": 0,
+    "articleTitle": "Transparent wood composite",
+    "articleURL": "https://en.wikipedia.org/wiki/Transparent_wood_composite",
+    "anchorText": "it is shatterproof, tough, and often retains or exceeds the strength of the original wood",
+    "thumbnailURL": null,
+    "attribution": "Text from Wikipedia, CC BY-SA 4.0"
+  },
+  {
+    "id": "115fc47e-77e3-4393-ab67-8d033547f382",
+    "date": "2026-12-07",
+    "format": "four",
+    "question": "The Western Schism split the Catholic Church from 1378. At its most tangled, in the early 1400s, how many rival men were simultaneously claiming to be the one legitimate pope?",
+    "choices": [
+      "Only one \u2014 the so-called 'rivals' were merely bishops",
+      "Two",
+      "Three",
+      "Seven"
+    ],
+    "correctIndex": 2,
+    "articleTitle": "Western Schism",
+    "articleURL": "https://en.wikipedia.org/wiki/Western_Schism",
+    "anchorText": "joined by a line of Pisan claimants in 1409",
+    "thumbnailURL": "https://upload.wikimedia.org/wikipedia/commons/3/3c/Grandes_Chroniques_de_Frances_de_Charles_V_-_BNF_fr2813_f208_%28Clercs_se_disputant%29.jpg",
+    "attribution": "Text from Wikipedia, CC BY-SA 4.0"
+  },
+  {
+    "id": "3e1c97cf-9959-4a90-ae88-8bf131272871",
+    "date": "2026-12-07",
+    "format": "tf",
+    "question": "For decades off the coast of Australia, a wild killer whale and its pod genuinely cooperated with human whalers \u2014 herding larger whales toward the whalers' boats \u2014 in an arrangement that rewarded both sides.",
+    "choices": [
+      "True",
+      "False"
+    ],
+    "correctIndex": 0,
+    "articleTitle": "Old Tom (orca)",
+    "articleURL": "https://en.wikipedia.org/wiki/Old_Tom_(orca)",
+    "anchorText": "who cooperated with and assisted whalers in the port of Eden",
+    "thumbnailURL": "https://upload.wikimedia.org/wikipedia/commons/2/2b/Killer_whale_squeleton.jpg",
+    "attribution": "Text from Wikipedia, CC BY-SA 4.0"
+  }
+]
