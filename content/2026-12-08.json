@@ -1,0 +1,120 @@
+[
+  {
+    "id": "86f4d5cf-57f3-4f83-a8d0-7d4788da5ce9",
+    "date": "2026-12-08",
+    "format": "tf",
+    "question": "Astrophysicists have seriously proposed \u2014 and modelled \u2014 a class of hypothetical worlds nicknamed 'blanets': planets that could form in orbit not around a star, but around a black hole.",
+    "choices": [
+      "True",
+      "False"
+    ],
+    "correctIndex": 0,
+    "articleTitle": "Blanet",
+    "articleURL": "https://en.wikipedia.org/wiki/Blanet",
+    "anchorText": "planets could form around supermassive black holes",
+    "thumbnailURL": "https://upload.wikimedia.org/wikipedia/commons/c/c5/Core_of_Galaxy_NGC_4261-_Artist_Concept_%28opo9547b%29.jpg",
+    "attribution": "Text from Wikipedia, CC BY-SA 4.0"
+  },
+  {
+    "id": "b529a424-ad70-4e2c-800f-825418ad0c45",
+    "date": "2026-12-08",
+    "format": "four",
+    "question": "Spacecraft routinely swing past Earth to pick up a 'gravity assist'. On several occasions mission teams noticed something odd, and still unexplained, about these passes \u2014 the so-called 'flyby anomaly'. What was it?",
+    "choices": [
+      "The craft came away travelling slightly faster than the laws of physics predicted",
+      "The craft's onboard atomic clocks were later found to have run slightly slow",
+      "The craft lost a tiny but strangely consistent amount of its speed on each pass",
+      "The craft drifted several kilometres away from its carefully predicted flight path"
+    ],
+    "correctIndex": 0,
+    "articleTitle": "Flyby anomaly",
+    "articleURL": "https://en.wikipedia.org/wiki/Flyby_anomaly",
+    "anchorText": "spacecraft have been observed to gain greater speed than scientists had predicted",
+    "thumbnailURL": null,
+    "attribution": "Text from Wikipedia, CC BY-SA 4.0"
+  },
+  {
+    "id": "287d704d-c2b1-4671-b56e-26092f3a1863",
+    "date": "2026-12-08",
+    "format": "four",
+    "question": "In 2007 a meteorite slammed into the ground near Carancas, Peru, and soon afterwards many local villagers who went to see the crater fell ill. What was eventually blamed for the sickness?",
+    "choices": [
+      "Dangerous radiation given off directly by the meteorite as it lay in the crater",
+      "Arsenic-laden groundwater that the impact's heat boiled into toxic fumes",
+      "An unknown microbe that had ridden down to Earth aboard the meteorite",
+      "Mass panic, with the reported illnesses turning out to be psychosomatic"
+    ],
+    "correctIndex": 1,
+    "articleTitle": "2007 Carancas impact event",
+    "articleURL": "https://en.wikipedia.org/wiki/2007_Carancas_impact_event",
+    "anchorText": "the illness was believed to have been caused by arsenic poisoning",
+    "thumbnailURL": null,
+    "attribution": "Text from Wikipedia, CC BY-SA 4.0"
+  },
+  {
+    "id": "fa4e9400-c93d-432b-8195-f8a22925b138",
+    "date": "2026-12-08",
+    "format": "tf",
+    "question": "In parts of medieval France, ordinary people venerated a greyhound as a folk saint \u2014 a protector and healer of children \u2014 and mothers would bring sick infants to the dog's shrine.",
+    "choices": [
+      "True",
+      "False"
+    ],
+    "correctIndex": 0,
+    "articleTitle": "Saint Guinefort",
+    "articleURL": "https://en.wikipedia.org/wiki/Saint_Guinefort",
+    "anchorText": "venerated the dog as a saint",
+    "thumbnailURL": "https://upload.wikimedia.org/wikipedia/commons/a/a9/L%27Enfant_endormi_sous_la_garde_d%27un_chien_courageux_par_Jeanne-Elisabeth_Chaudet.jpg",
+    "attribution": "Text from Wikipedia, CC BY-SA 4.0"
+  },
+  {
+    "id": "fa0bd8c4-95a6-4d8d-b02e-ab6aa35dcc38",
+    "date": "2026-12-08",
+    "format": "four",
+    "question": "Chemists have made a free-flowing white powder, used in research, that is startling once you learn what it mostly is. What is 'dry water' actually composed of?",
+    "choices": [
+      "Finely powdered ice that has to be kept carefully below freezing point",
+      "A dried mineral salt that steadily pulls moisture out of the surrounding air",
+      "Ordinary liquid water \u2014 about 95% of it \u2014 wrapped in a fine silica coating",
+      "Tiny beads of silica gel that in fact contain no water at all"
+    ],
+    "correctIndex": 2,
+    "articleTitle": "Dry water",
+    "articleURL": "https://en.wikipedia.org/wiki/Dry_water",
+    "anchorText": "Dry water consists of 95% liquid water",
+    "thumbnailURL": null,
+    "attribution": "Text from Wikipedia, CC BY-SA 4.0"
+  },
+  {
+    "id": "bcd31ca3-cce1-442a-b435-7a0a3d2467f5",
+    "date": "2026-12-08",
+    "format": "tf",
+    "question": "The small 'flint' that produces the shower of sparks in a cigarette lighter or a camping fire-starter is, despite the name, a piece of genuine flint stone.",
+    "choices": [
+      "True",
+      "False"
+    ],
+    "correctIndex": 1,
+    "articleTitle": "Ferrocerium",
+    "articleURL": "https://en.wikipedia.org/wiki/Ferrocerium",
+    "anchorText": "ferrocerium is sometimes mistakenly referred to as",
+    "thumbnailURL": "https://upload.wikimedia.org/wikipedia/commons/4/4d/Lighter_flint_spark_trails.png",
+    "attribution": "Text from Wikipedia, CC BY-SA 4.0"
+  },
+  {
+    "id": "ade2f95e-a512-4b13-913c-6b6092155e99",
+    "date": "2026-12-08",
+    "format": "tf",
+    "question": "The cone-shaped cloud of vapour that sometimes wraps around a fast jet is a reliable sign that the aircraft has just broken the sound barrier.",
+    "choices": [
+      "True",
+      "False"
+    ],
+    "correctIndex": 1,
+    "articleTitle": "Prandtl\u2013Glauert singularity",
+    "articleURL": "https://en.wikipedia.org/wiki/Prandtl%E2%80%93Glauert_singularity",
+    "anchorText": "condensation clouds can be produced in purely subsonic flow over wings",
+    "thumbnailURL": "https://upload.wikimedia.org/wikipedia/commons/d/d0/FA-18_Hornet_breaking_sound_barrier_%287_July_1999%29.jpg",
+    "attribution": "Text from Wikipedia, CC BY-SA 4.0"
+  }
+]
