@@ -1,0 +1,104 @@
+[
+  {
+    "id": "d05a968d-713c-4463-9b77-03fc695d86c8",
+    "date": "2026-12-09",
+    "format": "tf",
+    "question": "For centuries the Cagots of France and Spain were shunned and segregated as a despised underclass. Yet they spoke the same language and kept the same religion as everyone around them, and historians have never found any ethnic, physical, or other trait that actually set them apart.",
+    "choices": [
+      "True",
+      "False"
+    ],
+    "correctIndex": 0,
+    "articleTitle": "Cagot",
+    "articleURL": "https://en.wikipedia.org/wiki/Cagot",
+    "anchorText": "there was no evidence to mark the Cagots as distinct from their neighbours",
+    "thumbnailURL": "https://upload.wikimedia.org/wikipedia/commons/f/ff/Agotes_Navarre_espagnole.jpg",
+    "attribution": "Text from Wikipedia, CC BY-SA 4.0"
+  },
+  {
+    "id": "4c15b051-2701-4109-ab93-a9687212bf30",
+    "date": "2026-12-09",
+    "format": "tf",
+    "question": "'Damnatio memoriae' \u2014 the practice of blotting a disgraced person out of the official record \u2014 is an ancient Latin term that the Romans themselves coined and used for the punishment.",
+    "choices": [
+      "True",
+      "False"
+    ],
+    "correctIndex": 1,
+    "articleTitle": "Damnatio memoriae",
+    "articleURL": "https://en.wikipedia.org/wiki/Damnatio_memoriae",
+    "anchorText": "the phrase was not used by the ancient Romans",
+    "thumbnailURL": "https://upload.wikimedia.org/wikipedia/commons/0/08/Portrait_of_family_of_Septimius_Severus_-_Altes_Museum_-_Berlin_-_Germany_2017.jpg",
+    "attribution": "Text from Wikipedia, CC BY-SA 4.0"
+  },
+  {
+    "id": "831b5ef6-ce52-4243-baaf-81b906247faf",
+    "date": "2026-12-09",
+    "format": "tf",
+    "question": "The Moon is not seismically dead: it has 'moonquakes'. Because the dry Moon damps vibrations so poorly, the shaking from a single moonquake can carry on for up to an hour \u2014 far longer than a typical earthquake on Earth.",
+    "choices": [
+      "True",
+      "False"
+    ],
+    "correctIndex": 0,
+    "articleTitle": "Quake (natural phenomenon)",
+    "articleURL": "https://en.wikipedia.org/wiki/Quake_(natural_phenomenon)",
+    "anchorText": "their shaking can last for up to an hour",
+    "thumbnailURL": null,
+    "attribution": "Text from Wikipedia, CC BY-SA 4.0"
+  },
+  {
+    "id": "be4613a1-af62-47af-ba4d-547f1f858768",
+    "date": "2026-12-09",
+    "format": "four",
+    "question": "The aardwolf is a shy, striped African mammal that belongs to the hyena family. How does it make its living?",
+    "choices": [
+      "It scavenges the leftover kills of lions and leopards, as the big hyenas do",
+      "It chases down small antelope, wearing them out over long open-country runs",
+      "It laps up termites by the hundred thousand, and eats almost nothing else",
+      "It digs up and cracks open the buried eggs of ostriches and crocodiles"
+    ],
+    "correctIndex": 2,
+    "articleTitle": "Aardwolf",
+    "articleURL": "https://en.wikipedia.org/wiki/Aardwolf",
+    "anchorText": "It eats insects and their larvae",
+    "thumbnailURL": "https://upload.wikimedia.org/wikipedia/commons/2/2f/Aardwolf%2C_Buffalo_Springs_National_Park%2C_Kenya_1_%28cropped%29.jpg",
+    "attribution": "Text from Wikipedia, CC BY-SA 4.0"
+  },
+  {
+    "id": "139050b1-1ec6-413b-8db3-99f898782a74",
+    "date": "2026-12-09",
+    "format": "four",
+    "question": "Which of these marine mammals holds the record for the deepest and longest dives ever measured?",
+    "choices": [
+      "The sperm whale, famed for hunting giant squid far down in the deep",
+      "The blue whale, the largest animal that has ever lived",
+      "The southern elephant seal, which spends many months out at sea",
+      "Cuvier's beaked whale, a comparatively little-known species"
+    ],
+    "correctIndex": 3,
+    "articleTitle": "Cuvier's beaked whale",
+    "articleURL": "https://en.wikipedia.org/wiki/Cuvier%27s_beaked_whale",
+    "anchorText": "holds the record for both the deepest and longest recorded dives among mammals",
+    "thumbnailURL": "https://upload.wikimedia.org/wikipedia/commons/7/7c/Ziphius_carvirostris.jpg",
+    "attribution": "Text from Wikipedia, CC BY-SA 4.0"
+  },
+  {
+    "id": "62fb8349-0dbf-434b-828d-3bfc65fc0b7f",
+    "date": "2026-12-09",
+    "format": "four",
+    "question": "Darwin's frog, a small frog of the forests of Chile and Argentina, has an unusual way of raising its young. What does it do?",
+    "choices": [
+      "The female sinks the eggs into the skin of her own back",
+      "The tadpoles grow up inside the mother's stomach and are later coughed back out",
+      "The male broods the developing tadpoles inside his own vocal sac",
+      "Both parents feed the young on a milk-like fluid oozing from their skin"
+    ],
+    "correctIndex": 2,
+    "articleTitle": "Darwin's frog",
+    "articleURL": "https://en.wikipedia.org/wiki/Darwin%27s_frog",
+    "anchorText": "facilitate development of his tadpoles inside his vocal sac",
+    "thumbnailURL": "https://upload.wikimedia.org/wikipedia/commons/f/f1/Ranita_de_Darwin_%28Rhinoderma_darwinii%29.png",
+    "attribution": "Text from Wikipedia, CC BY-SA 4.0"
+  }
+]
