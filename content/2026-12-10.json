@@ -1,0 +1,170 @@
+[
+  {
+    "id": "142e944f-3be8-4267-b15e-256bad89bb07",
+    "date": "2026-12-10",
+    "format": "tf",
+    "question": "A magnetohydrodynamic (MHD) generator makes electricity by firing a stream of searingly hot, electrically conducting gas straight through a magnetic field \u2014 producing current with no turbine, no spinning coils, and no moving parts at all.",
+    "choices": [
+      "True",
+      "False"
+    ],
+    "correctIndex": 0,
+    "articleTitle": "Magnetohydrodynamic generator",
+    "articleURL": "https://en.wikipedia.org/wiki/Magnetohydrodynamic_generator",
+    "anchorText": "they operate without moving parts",
+    "thumbnailURL": null,
+    "attribution": "Text from Wikipedia, CC BY-SA 4.0"
+  },
+  {
+    "id": "4b0f4b2c-765b-4812-b320-4ef44f27f3f1",
+    "date": "2026-12-10",
+    "format": "four",
+    "question": "Some of the earliest digital computers held their working data in a startling physical form. In one common design, each bit was kept 'alive' as...",
+    "choices": [
+      "A droplet of ink inching steadily along a narrow glass capillary tube, drop by drop",
+      "A puff of pressurised air circulating endlessly through a loop of fine copper piping",
+      "A sound pulse travelling round and round endlessly through a long tube of liquid mercury",
+      "A spark jumping continuously back and forth between two closely spaced charged metal plates"
+    ],
+    "correctIndex": 2,
+    "articleTitle": "Delay-line memory",
+    "articleURL": "https://en.wikipedia.org/wiki/Delay-line_memory",
+    "anchorText": "a column of mercury with piezo crystal transducers",
+    "thumbnailURL": null,
+    "attribution": "Text from Wikipedia, CC BY-SA 4.0"
+  },
+  {
+    "id": "1dfd2802-cfbf-4cde-bd4f-f395ab5d2f3a",
+    "date": "2026-12-10",
+    "format": "four",
+    "question": "Poland's Elbl\u0105g Canal climbs about 100 metres between lakes with no room for ordinary locks on the steepest stretches. How do boats get up and down there?",
+    "choices": [
+      "They pass through a towering stack of more than fifty separate locks set one above another",
+      "Floating cranes lift each boat bodily out and lower it down into the next lake along",
+      "Each boat floats into a vast vertical lift that raises the water and the boat together as one",
+      "They are hauled out of the water onto wheeled carriages and dragged overland up railed slopes"
+    ],
+    "correctIndex": 3,
+    "articleTitle": "Elbl\u0105g Canal",
+    "articleURL": "https://en.wikipedia.org/wiki/Elbl%C4%85g_Canal",
+    "anchorText": "Boats are carried on carriages that run on these rails",
+    "thumbnailURL": "https://upload.wikimedia.org/wikipedia/commons/7/73/Elbl%C4%85g-Ostr%C3%B3da-kanaal.jpg",
+    "attribution": "Text from Wikipedia, CC BY-SA 4.0"
+  },
+  {
+    "id": "c2a89a35-b1f4-4817-b8a2-1f49f651f079",
+    "date": "2026-12-10",
+    "format": "four",
+    "question": "A 'fire piston' is an ancient fire-making tool used across Southeast Asia and the Pacific. How does it set tinder alight?",
+    "choices": [
+      "Slamming a piston down a sealed tube compresses the air until it is hot enough to light the tinder",
+      "Spinning the piston hard against the inside of the tube makes friction heat, much like a rapid fire-drill",
+      "Striking the metal piston against a hard flint throws a bright shower of sparks onto the tinder",
+      "A small curved lens set into the piston focuses the sun's rays onto the tinder inside the tube"
+    ],
+    "correctIndex": 0,
+    "articleTitle": "Fire piston",
+    "articleURL": "https://en.wikipedia.org/wiki/Fire_piston",
+    "anchorText": "by rapid and adiabatic compression to ignite a piece of tinder",
+    "thumbnailURL": "https://upload.wikimedia.org/wikipedia/commons/5/58/Fire_piston.jpg",
+    "attribution": "Text from Wikipedia, CC BY-SA 4.0"
+  },
+  {
+    "id": "8072245c-01d9-4b0d-a5e0-248bb10063f0",
+    "date": "2026-12-10",
+    "format": "tf",
+    "question": "An ornithopter is an aircraft that flies by flapping its wings like a bird or insect. Such machines are not merely toys and models: larger, piloted ornithopters have actually achieved flight.",
+    "choices": [
+      "True",
+      "False"
+    ],
+    "correctIndex": 0,
+    "articleTitle": "Ornithopter",
+    "articleURL": "https://en.wikipedia.org/wiki/Ornithopter",
+    "anchorText": "larger, crewed fliers have also found experimental success",
+    "thumbnailURL": null,
+    "attribution": "Text from Wikipedia, CC BY-SA 4.0"
+  },
+  {
+    "id": "407eb242-2dee-4eb9-9853-d7650164910e",
+    "date": "2026-12-10",
+    "format": "tf",
+    "question": "The Moon's gravity is surprisingly uneven. Dense buried 'mass concentrations' make its gravitational field so lumpy that they can tug a low-orbiting satellite off course and eventually drag it down to crash into the surface.",
+    "choices": [
+      "True",
+      "False"
+    ],
+    "correctIndex": 0,
+    "articleTitle": "Mass concentration (astronomy)",
+    "articleURL": "https://en.wikipedia.org/wiki/Mass_concentration_(astronomy)",
+    "anchorText": "distort the orbit enough for the satellite to impact the surface",
+    "thumbnailURL": "https://upload.wikimedia.org/wikipedia/commons/1/1d/MareSmithiiTG.jpg",
+    "attribution": "Text from Wikipedia, CC BY-SA 4.0"
+  },
+  {
+    "id": "5fe2718a-6902-411e-b831-b5f41d7e14a9",
+    "date": "2026-12-10",
+    "format": "two",
+    "question": "A transit of Venus across the face of the Sun is famously rare \u2014 the last pair came eight years apart, and the next is not until 2117. How often does the planet Mercury transit the Sun?",
+    "choices": [
+      "Even more rarely than Venus \u2014 only about once every few centuries",
+      "Far more often than Venus \u2014 roughly 13 or 14 times every century"
+    ],
+    "correctIndex": 1,
+    "articleTitle": "Transit of Mercury",
+    "articleURL": "https://en.wikipedia.org/wiki/Transit_of_Mercury",
+    "anchorText": "much more frequently than transits of Venus",
+    "thumbnailURL": "https://upload.wikimedia.org/wikipedia/commons/2/2c/Transit_Of_Mercury%2C_May_9th%2C_2016.png",
+    "attribution": "Text from Wikipedia, CC BY-SA 4.0"
+  },
+  {
+    "id": "4e7cb60c-a796-4454-bb33-9514aa5e2d8c",
+    "date": "2026-12-10",
+    "format": "tf",
+    "question": "The fastest spacecraft humans have ever built is not one speeding out of the Solar System, such as Voyager, but a probe that reaches its record speed by repeatedly diving through the outer atmosphere of the Sun.",
+    "choices": [
+      "True",
+      "False"
+    ],
+    "correctIndex": 0,
+    "articleTitle": "Parker Solar Probe",
+    "articleURL": "https://en.wikipedia.org/wiki/Parker_Solar_Probe",
+    "anchorText": "It is the fastest object ever built on Earth",
+    "thumbnailURL": "https://upload.wikimedia.org/wikipedia/commons/1/1c/Parker_Solar_Probe.jpg",
+    "attribution": "Text from Wikipedia, CC BY-SA 4.0"
+  },
+  {
+    "id": "21deb2a7-2379-4a6c-bd78-70b3cd230fba",
+    "date": "2026-12-10",
+    "format": "four",
+    "question": "The northern fulmar is a gull-like seabird of the open ocean. Even as a defenceless-looking chick in the nest, it has a startlingly effective way of fending off predators. What is it?",
+    "choices": [
+      "It plays dead so convincingly and so completely that a circling predator loses interest and leaves",
+      "It puffs its whole body up with air until it is simply far too big to be swallowed whole",
+      "It mimics the loud, harsh call of a much larger and far more dangerous seabird nearby",
+      "It projectile-vomits a foul, waxy oil that mats a predator's feathers and can even kill it"
+    ],
+    "correctIndex": 3,
+    "articleTitle": "Northern fulmar",
+    "articleURL": "https://en.wikipedia.org/wiki/Northern_fulmar",
+    "anchorText": "It will mat the plumage of avian predators",
+    "thumbnailURL": "https://upload.wikimedia.org/wikipedia/commons/3/34/Fulmar_%28Fulmarus_glacialis%29_in_flight_Moher.jpg",
+    "attribution": "Text from Wikipedia, CC BY-SA 4.0"
+  },
+  {
+    "id": "eabfc4e3-391c-44d8-b5d8-fb7718f0c75c",
+    "date": "2026-12-10",
+    "format": "tf",
+    "question": "Adult mayflies, which live only briefly after leaving the water, spend that short time feeding busily on pollen and nectar to fuel their mating flights.",
+    "choices": [
+      "True",
+      "False"
+    ],
+    "correctIndex": 1,
+    "articleTitle": "Mayfly",
+    "articleURL": "https://en.wikipedia.org/wiki/Mayfly",
+    "anchorText": "three ocelli and non-functional mouthparts",
+    "thumbnailURL": "https://upload.wikimedia.org/wikipedia/commons/4/49/Rhithrogena_germanica_subimago_on_Equisetum_hyemale.jpg",
+    "attribution": "Text from Wikipedia, CC BY-SA 4.0"
+  }
+]
