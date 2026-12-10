@@ -1,0 +1,66 @@
+[
+  {
+    "id": "25e9a185-a8ae-43b7-8338-d2d7b0a46f20",
+    "date": "2026-12-11",
+    "format": "tf",
+    "question": "A Wells turbine, used in wave-power plants, keeps spinning in the same direction no matter which way the air rushes through it \u2014 so it works whether the waves are forcing air out or sucking it back in.",
+    "choices": [
+      "True",
+      "False"
+    ],
+    "correctIndex": 0,
+    "articleTitle": "Wells turbine",
+    "articleURL": "https://en.wikipedia.org/wiki/Wells_turbine",
+    "anchorText": "rotates continuously in one direction independent of the direction of the air flow",
+    "thumbnailURL": null,
+    "attribution": "Text from Wikipedia, CC BY-SA 4.0"
+  },
+  {
+    "id": "93046a3b-4f7b-46ea-80e5-7d0f72f76a06",
+    "date": "2026-12-11",
+    "format": "two",
+    "question": "The supertanker Seawise Giant was the largest ship ever built \u2014 far too big to fit through the Suez or Panama Canals. Could it at least sail through the English Channel?",
+    "choices": [
+      "No \u2014 fully loaded, it was too big even for the English Channel",
+      "Yes \u2014 the Channel is open sea, with plenty of room for any ship"
+    ],
+    "correctIndex": 0,
+    "articleTitle": "Seawise Giant",
+    "articleURL": "https://en.wikipedia.org/wiki/Seawise_Giant",
+    "anchorText": "incapable of navigating the English Channel",
+    "thumbnailURL": null,
+    "attribution": "Text from Wikipedia, CC BY-SA 4.0"
+  },
+  {
+    "id": "1a9f7db3-92fd-4cb6-ae90-eeb0e6015e1f",
+    "date": "2026-12-11",
+    "format": "tf",
+    "question": "A handful of small songbirds in the rainforests of New Guinea are genuinely poisonous: they carry in their skin and feathers the very same potent toxin that poison-dart frogs use.",
+    "choices": [
+      "True",
+      "False"
+    ],
+    "correctIndex": 0,
+    "articleTitle": "Blue-capped ifrit",
+    "articleURL": "https://en.wikipedia.org/wiki/Blue-capped_ifrit",
+    "anchorText": "one of the few birds that accumulate batrachotoxin",
+    "thumbnailURL": "https://upload.wikimedia.org/wikipedia/commons/7/7c/Ifrita_kowaldi_1899.jpg",
+    "attribution": "Text from Wikipedia, CC BY-SA 4.0"
+  },
+  {
+    "id": "263f5eaa-a45b-4bdf-9949-8f268a5a44c1",
+    "date": "2026-12-11",
+    "format": "tf",
+    "question": "The pacu is a South American fish closely related to the piranha. Just like its notorious cousin, it is an aggressive carnivore that hunts and tears apart living prey.",
+    "choices": [
+      "True",
+      "False"
+    ],
+    "correctIndex": 1,
+    "articleTitle": "Pacu",
+    "articleURL": "https://en.wikipedia.org/wiki/Pacu",
+    "anchorText": "As a primarily vegetarian fish",
+    "thumbnailURL": "https://upload.wikimedia.org/wikipedia/commons/b/bf/Pacu_shedd.jpg",
+    "attribution": "Text from Wikipedia, CC BY-SA 4.0"
+  }
+]
