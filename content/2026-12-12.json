@@ -1,0 +1,36 @@
+[
+  {
+    "id": "029a5068-ac49-4db9-a436-f297a94c0077",
+    "date": "2026-12-12",
+    "format": "tf",
+    "question": "The famous black, skeletal camel-thorn trees of Deadvlei in Namibia have survived standing for centuries because the wood has gradually turned to stone \u2014 it has petrified.",
+    "choices": [
+      "True",
+      "False"
+    ],
+    "correctIndex": 1,
+    "articleTitle": "Deadvlei",
+    "articleURL": "https://en.wikipedia.org/wiki/Deadvlei",
+    "anchorText": "Though not petrified, the wood has not decomposed because the area is so dry",
+    "thumbnailURL": "https://upload.wikimedia.org/wikipedia/commons/c/c0/Dead_Vlei_4.jpg",
+    "attribution": "Text from Wikipedia, CC BY-SA 4.0"
+  },
+  {
+    "id": "b279debe-03b0-4b11-96e8-9b20869e0a55",
+    "date": "2026-12-12",
+    "format": "four",
+    "question": "Which of these holds the record as the hottest inhabited place on Earth, measured by year-round average temperature?",
+    "choices": [
+      "Death Valley, in California in the United States",
+      "Dallol, in the Danakil Depression of northern Ethiopia",
+      "Timbuktu, out on the southern edge of the Sahara in Mali",
+      "Kuwait City, on the shore of the Persian Gulf"
+    ],
+    "correctIndex": 1,
+    "articleTitle": "Dallol (ghost town)",
+    "articleURL": "https://en.wikipedia.org/wiki/Dallol_(ghost_town)",
+    "anchorText": "the hottest place year-round on the planet",
+    "thumbnailURL": "https://upload.wikimedia.org/wikipedia/commons/7/70/Ruins_of_Dallol%2C_Ethiopia.jpg",
+    "attribution": "Text from Wikipedia, CC BY-SA 4.0"
+  }
+]
