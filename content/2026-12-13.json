@@ -1,0 +1,18 @@
+[
+  {
+    "id": "37aeff95-ee31-4772-91e3-27d0db78b9dc",
+    "date": "2026-12-13",
+    "format": "tf",
+    "question": "More than two thousand years ago, craftsmen in ancient China were already manufacturing a synthetic purple pigment \u2014 an artificial colour, not one simply dug or ground out of nature.",
+    "choices": [
+      "True",
+      "False"
+    ],
+    "correctIndex": 0,
+    "articleTitle": "Han purple and Han blue",
+    "articleURL": "https://en.wikipedia.org/wiki/Han_purple_and_Han_blue",
+    "anchorText": "was the first to develop a synthetic one",
+    "thumbnailURL": "https://upload.wikimedia.org/wikipedia/commons/5/50/Eastern_Han_Luoyang_Mural_of_Liubo_players.jpg",
+    "attribution": "Text from Wikipedia, CC BY-SA 4.0"
+  }
+]
