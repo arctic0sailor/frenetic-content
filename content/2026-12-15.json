@@ -1,0 +1,154 @@
+[
+  {
+    "id": "a5e12012-5dd2-4a13-9787-8701f0190ccb",
+    "date": "2026-12-15",
+    "format": "four",
+    "question": "An 'Euler brick' is a box whose length, width, height and all three face-diagonals are whole numbers. A 'perfect cuboid' would be an Euler brick whose long corner-to-opposite-corner space diagonal is ALSO a whole number. Does a perfect cuboid exist?",
+    "choices": [
+      "Yes \u2014 several were catalogued by ancient Greek geometers studying whole-number boxes",
+      "No \u2014 it was proven impossible in the 1800s by a short and rather elegant argument",
+      "Nobody knows \u2014 none has ever been found, and no one has proved that none can exist",
+      "Yes \u2014 infinitely many are known, churned out by a formula like Pythagorean triples"
+    ],
+    "correctIndex": 2,
+    "articleTitle": "Euler brick",
+    "articleURL": "https://en.wikipedia.org/wiki/Euler_brick",
+    "anchorText": "no one has proven that none exist",
+    "thumbnailURL": null,
+    "attribution": "Text from Wikipedia, CC BY-SA 4.0"
+  },
+  {
+    "id": "3e8499d5-693d-412e-813d-42d548f371d2",
+    "date": "2026-12-15",
+    "format": "tf",
+    "question": "Start anywhere inside a triangle. Repeatedly roll a die to pick one of the three corners at random, jump halfway toward that corner, and mark the spot \u2014 again and again. Although every move is random, the marks gradually build an intricate, perfectly ordered fractal rather than a shapeless smudge.",
+    "choices": [
+      "True",
+      "False"
+    ],
+    "correctIndex": 0,
+    "articleTitle": "Chaos game",
+    "articleURL": "https://en.wikipedia.org/wiki/Chaos_game",
+    "anchorText": "a method of creating a fractal, using a polygon and an initial point selected at random",
+    "thumbnailURL": null,
+    "attribution": "Text from Wikipedia, CC BY-SA 4.0"
+  },
+  {
+    "id": "e08eea45-ce73-4065-8b6f-8f6fa777c045",
+    "date": "2026-12-15",
+    "format": "four",
+    "question": "In the card game Set, the 81 cards vary in four features and a 'Set' is a special matching trio. Players lay cards out and race to spot Sets. What is the most cards you could ever place on the table that contain NO valid Set at all?",
+    "choices": [
+      "26 cards \u2014 nearly a third of the whole deck can be shown with no Set present",
+      "20 cards \u2014 and beyond that number a Set is mathematically guaranteed to appear",
+      "No fixed limit exists; with bad enough luck the entire deck can show no Set at all",
+      "12 cards \u2014 the standard opening layout already happens to be the largest possible"
+    ],
+    "correctIndex": 1,
+    "articleTitle": "Set (card game)",
+    "articleURL": "https://en.wikipedia.org/wiki/Set_(card_game)",
+    "anchorText": "The largest number of cards that can be assembled without forming a set",
+    "thumbnailURL": "https://upload.wikimedia.org/wikipedia/commons/8/8f/Set-game-cards.png",
+    "attribution": "Text from Wikipedia, CC BY-SA 4.0"
+  },
+  {
+    "id": "3ab14c53-8675-4761-8de7-5483a790c89b",
+    "date": "2026-12-15",
+    "format": "tf",
+    "question": "On a flat map, at most four countries can be arranged so that each one borders all the others. For solids the surprising answer is larger: there exists a seven-faced polyhedron arranged so that every single face shares an edge with each of the other six faces.",
+    "choices": [
+      "True",
+      "False"
+    ],
+    "correctIndex": 0,
+    "articleTitle": "Szilassi polyhedron",
+    "articleURL": "https://en.wikipedia.org/wiki/Szilassi_polyhedron",
+    "anchorText": "Each face of this polyhedron shares an edge with each other face",
+    "thumbnailURL": null,
+    "attribution": "Text from Wikipedia, CC BY-SA 4.0"
+  },
+  {
+    "id": "1c61d6cb-8428-4c2d-97dc-19a4e170ff54",
+    "date": "2026-12-15",
+    "format": "tf",
+    "question": "Here is a classic puzzle: a goat is tied by a rope to a point on the fence of a circular field; how long should the rope be so the goat can graze exactly half the field? Being so easy to state, the problem has a tidy exact formula that has been known since the 1700s.",
+    "choices": [
+      "True",
+      "False"
+    ],
+    "correctIndex": 1,
+    "articleTitle": "Goat grazing problem",
+    "articleURL": "https://en.wikipedia.org/wiki/Goat_grazing_problem",
+    "anchorText": "they do not have closed-form analytical solutions in the Euclidean plane",
+    "thumbnailURL": null,
+    "attribution": "Text from Wikipedia, CC BY-SA 4.0"
+  },
+  {
+    "id": "b690022a-90eb-4b7f-b082-3f18086f05d3",
+    "date": "2026-12-15",
+    "format": "tf",
+    "question": "Weld a small wheel to the centre of a big wheel so the two turn together. Roll the big wheel along the ground for exactly one full revolution. The small wheel, turning that same one revolution, traces out along its own line exactly the same total distance as the big wheel \u2014 even though its circumference is far shorter.",
+    "choices": [
+      "True",
+      "False"
+    ],
+    "correctIndex": 0,
+    "articleTitle": "Aristotle's wheel paradox",
+    "articleURL": "https://en.wikipedia.org/wiki/Aristotle%27s_wheel_paradox",
+    "anchorText": "the distances moved by both circles' circumferences are the same",
+    "thumbnailURL": null,
+    "attribution": "Text from Wikipedia, CC BY-SA 4.0"
+  },
+  {
+    "id": "0b4f7434-671b-49a1-a67a-039f6dc436d4",
+    "date": "2026-12-15",
+    "format": "four",
+    "question": "After a viral infection, some people develop 'parosmia'. What does it actually do to their sense of smell?",
+    "choices": [
+      "It erases the sense of smell entirely, leaving every single thing odourless",
+      "It makes ordinary smells \u2014 coffee, food \u2014 register as foul, rotten or burnt",
+      "It floods the nose with phantom odours even when nothing at all is present",
+      "It sharpens smell so much that everyday scents turn utterly overwhelming"
+    ],
+    "correctIndex": 1,
+    "articleTitle": "Parosmia",
+    "articleURL": "https://en.wikipedia.org/wiki/Parosmia",
+    "anchorText": "transformed into an unpleasant aroma, typically a burned, rotting, fecal, or chemical smell",
+    "thumbnailURL": null,
+    "attribution": "Text from Wikipedia, CC BY-SA 4.0"
+  },
+  {
+    "id": "c3fd7a40-6aac-4a37-9fd9-36775ab4d4dd",
+    "date": "2026-12-15",
+    "format": "four",
+    "question": "'Tin whiskers' have shorted out satellites, pacemakers and nuclear-plant equipment. What exactly are they?",
+    "choices": [
+      "Fine threads of corrosion that creep sideways across a damp metal surface",
+      "Droplets of molten solder flung across a whole circuit board by vibration, then set hard",
+      "Dust-fine metal filings left behind on the circuitry by careless machining work",
+      "Hair-thin metal crystals that grow, entirely on their own, straight out of solid metal"
+    ],
+    "correctIndex": 3,
+    "articleTitle": "Whisker (metallurgy)",
+    "articleURL": "https://en.wikipedia.org/wiki/Whisker_(metallurgy)",
+    "anchorText": "the spontaneous growth of tiny, filiform hairs from a metallic surface",
+    "thumbnailURL": "https://upload.wikimedia.org/wikipedia/commons/4/48/SilverSulfideWhiskers1.jpg",
+    "attribution": "Text from Wikipedia, CC BY-SA 4.0"
+  },
+  {
+    "id": "7f3b5f64-5524-41ca-a6f4-2aa35a0d4e5e",
+    "date": "2026-12-15",
+    "format": "tf",
+    "question": "You can loop a thin wire over a solid block of ice, hang heavy weights from the wire, and it will slowly cut all the way down through the block \u2014 yet the ice refreezes behind it, so the block remains a single solid piece afterwards.",
+    "choices": [
+      "True",
+      "False"
+    ],
+    "correctIndex": 0,
+    "articleTitle": "Regelation",
+    "articleURL": "https://en.wikipedia.org/wiki/Regelation",
+    "anchorText": "the ice block will remain intact even after wire passes completely through",
+    "thumbnailURL": "https://upload.wikimedia.org/wikipedia/commons/4/45/Regelation_Image_from_page_256_of_%22The_Ontario_high_school_physics%22_%281917%29.jpg",
+    "attribution": "Text from Wikipedia, CC BY-SA 4.0"
+  }
+]
