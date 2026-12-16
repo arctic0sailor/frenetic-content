@@ -1,0 +1,134 @@
+[
+  {
+    "id": "db5392ca-e139-4601-beed-ab3dbefa589e",
+    "date": "2026-12-17",
+    "format": "two",
+    "question": "Lower a spinning rod into a tub of a stretchy, egg-white-like liquid (a viscoelastic fluid) and switch it on. What does the liquid near the rod do?",
+    "choices": [
+      "It is drawn inward toward the rod and climbs upward around the spinning rod",
+      "It is flung outward away from the rod, forming a dip or hollow around it"
+    ],
+    "correctIndex": 0,
+    "articleTitle": "Weissenberg effect",
+    "articleURL": "https://en.wikipedia.org/wiki/Weissenberg_effect",
+    "anchorText": "the solution is drawn towards the rod and rises up around it",
+    "thumbnailURL": "https://upload.wikimedia.org/wikipedia/commons/9/92/Effet_Weissenberg.jpg",
+    "attribution": "Text from Wikipedia, CC BY-SA 4.0"
+  },
+  {
+    "id": "97c5c42e-ff00-4009-924b-418a668cf3e6",
+    "date": "2026-12-17",
+    "format": "tf",
+    "question": "Pour a thin stream of a liquid like shampoo or liquid soap onto a surface, and the growing little pile can suddenly spit a stream of liquid back upward, leaping off the surface.",
+    "choices": [
+      "True",
+      "False"
+    ],
+    "correctIndex": 0,
+    "articleTitle": "Kaye effect",
+    "articleURL": "https://en.wikipedia.org/wiki/Kaye_effect",
+    "anchorText": "the surface suddenly spouted an upcoming jet of liquid which merged with the downgoing one",
+    "thumbnailURL": "https://upload.wikimedia.org/wikipedia/commons/b/b0/The_Kaye-Effect.jpg",
+    "attribution": "Text from Wikipedia, CC BY-SA 4.0"
+  },
+  {
+    "id": "058ee826-97a9-4dea-8177-9d2eb598feee",
+    "date": "2026-12-17",
+    "format": "four",
+    "question": "A 'Benham's top' is a disk printed with nothing but black and white markings. When you spin it, what do most people see?",
+    "choices": [
+      "The whole disk appearing to lift up and hover some distance above the surface it rests on",
+      "A smooth, featureless grey, with the black and white blending completely together",
+      "Pale bands of colour appearing on the spinning disk, despite only black and white ink",
+      "The printed pattern appearing to rotate backwards against the spin of the disk"
+    ],
+    "correctIndex": 2,
+    "articleTitle": "Fechner color effect",
+    "articleURL": "https://en.wikipedia.org/wiki/Fechner_color_effect",
+    "anchorText": "an illusion of color seen when looking at certain rapidly changing or moving black-and-white patterns",
+    "thumbnailURL": null,
+    "attribution": "Text from Wikipedia, CC BY-SA 4.0"
+  },
+  {
+    "id": "fdd4b50a-a8ed-41be-9194-75d81b79c1f1",
+    "date": "2026-12-17",
+    "format": "tf",
+    "question": "In parts of the Arctic the ground is covered with remarkably regular rings, polygons and stripes of sorted stones. These neat geometric patterns were laid out by prehistoric humans arranging the rocks.",
+    "choices": [
+      "True",
+      "False"
+    ],
+    "correctIndex": 1,
+    "articleTitle": "Patterned ground",
+    "articleURL": "https://en.wikipedia.org/wiki/Patterned_ground",
+    "anchorText": "repeated freezing and thawing of groundwater forces larger stones toward the surface",
+    "thumbnailURL": "https://upload.wikimedia.org/wikipedia/commons/a/a9/Frost_upheaval.jpg",
+    "attribution": "Text from Wikipedia, CC BY-SA 4.0"
+  },
+  {
+    "id": "5e27559f-a18c-44cc-bf12-d6193418a1ff",
+    "date": "2026-12-17",
+    "format": "tf",
+    "question": "In 1834 an engineer watching a canal boat stop saw a single rounded hump of water roll on ahead by itself, holding its shape. Astonished, he chased it on horseback for over a mile as it kept rolling along unchanged.",
+    "choices": [
+      "True",
+      "False"
+    ],
+    "correctIndex": 0,
+    "articleTitle": "Soliton",
+    "articleURL": "https://en.wikipedia.org/wiki/Soliton",
+    "anchorText": "I followed it on horseback, and overtook it still rolling on",
+    "thumbnailURL": "https://upload.wikimedia.org/wikipedia/commons/4/4f/Soliton_hydro.jpg",
+    "attribution": "Text from Wikipedia, CC BY-SA 4.0"
+  },
+  {
+    "id": "8b0df5b6-cc93-4b86-9072-7802bbb48787",
+    "date": "2026-12-17",
+    "format": "tf",
+    "question": "The 'black drop effect' \u2014 a dark teardrop that seems to join Venus to the Sun's edge as the planet crosses it \u2014 is caused by Venus's thick atmosphere bending the sunlight.",
+    "choices": [
+      "True",
+      "False"
+    ],
+    "correctIndex": 1,
+    "articleTitle": "Black drop effect",
+    "articleURL": "https://en.wikipedia.org/wiki/Black_drop_effect",
+    "anchorText": "although Mercury has no significant atmosphere",
+    "thumbnailURL": "https://upload.wikimedia.org/wikipedia/commons/3/30/Venustransit_2004-06-08_07-44.jpg",
+    "attribution": "Text from Wikipedia, CC BY-SA 4.0"
+  },
+  {
+    "id": "3c8b6a08-bbf2-4c2a-93be-61d1c8180199",
+    "date": "2026-12-17",
+    "format": "tf",
+    "question": "At almost any given moment, Earth is thought to have at least one extra tiny natural 'mini-moon' \u2014 a small asteroid temporarily captured into orbit \u2014 though they are usually too faint for us to spot.",
+    "choices": [
+      "True",
+      "False"
+    ],
+    "correctIndex": 0,
+    "articleTitle": "Temporary satellite",
+    "articleURL": "https://en.wikipedia.org/wiki/Temporary_satellite",
+    "anchorText": "Earth has at least one temporary satellite",
+    "thumbnailURL": "https://upload.wikimedia.org/wikipedia/commons/e/e0/2020_CD3_Gemini_Color_crop.jpg",
+    "attribution": "Text from Wikipedia, CC BY-SA 4.0"
+  },
+  {
+    "id": "d37c912d-2ba7-41e5-81c7-4eb34c84b4bd",
+    "date": "2026-12-17",
+    "format": "four",
+    "question": "For centuries in Japan, the custom of 'ohaguro' \u2014 deliberately dyeing one's teeth solid, glossy black \u2014 was widely regarded as what?",
+    "choices": [
+      "A punishment branding criminals so they could be recognised for life",
+      "A sign of deep mourning, worn only in the year after a close relative's death",
+      "A quarantine marker showing a person was recovering from a contagious disease",
+      "A mark of beauty and refined status, especially among women and the nobility"
+    ],
+    "correctIndex": 3,
+    "articleTitle": "Ohaguro",
+    "articleURL": "https://en.wikipedia.org/wiki/Ohaguro",
+    "anchorText": "was considered a symbol of beauty for much of this time",
+    "thumbnailURL": "https://upload.wikimedia.org/wikipedia/commons/9/96/Vrouw%2C_de_handen_warmend_bij_een_hibachi_32_moderne_types_%28serietitel%29_Imayo_sanjuniso_%28serietitel_op_object%29%2C_RP-P-2008-245.jpg",
+    "attribution": "Text from Wikipedia, CC BY-SA 4.0"
+  }
+]
