@@ -1,0 +1,256 @@
+[
+  {
+    "id": "c277b0d8-fc9e-4f5a-b64d-64d1a09ed8a3",
+    "date": "2026-12-18",
+    "format": "four",
+    "question": "Ancient writers such as Pliny the Elder described the Blemmyes, a real people living south of Egypt, in what fantastical way?",
+    "choices": [
+      "As giants who stood three times the height of an ordinary man",
+      "As headless men whose faces were set directly into their chests",
+      "As men with the heads of dogs who could speak only in barks",
+      "As people who never died, but lived on for many hundreds of years"
+    ],
+    "correctIndex": 1,
+    "articleTitle": "Blemmyes",
+    "articleURL": "https://en.wikipedia.org/wiki/Blemmyes",
+    "anchorText": "described them as headless beings with their faces on their chests",
+    "thumbnailURL": "https://upload.wikimedia.org/wikipedia/commons/1/1d/Blemmyes_map.jpg",
+    "attribution": "Text from Wikipedia, CC BY-SA 4.0"
+  },
+  {
+    "id": "42d0d33c-bd4b-462b-af69-62dda9bac09f",
+    "date": "2026-12-18",
+    "format": "four",
+    "question": "Tipu's Tiger is an 18th-century automaton, made for an Indian ruler, of a tiger mauling a near-life-size British man; a crank makes the man wail and the tiger grunt. What else is built into the object?",
+    "choices": [
+      "A loaded flintlock pistol rigged to fire at anyone who ever dared to touch it",
+      "A clock that tells the hour on a small dial set into the tiger's eye",
+      "A hidden compartment holding a cache of the ruler's finest state jewels",
+      "A working pipe organ, its keyboard hidden behind a flap in the tiger's flank"
+    ],
+    "correctIndex": 3,
+    "articleTitle": "Tipu's Tiger",
+    "articleURL": "https://en.wikipedia.org/wiki/Tipu%27s_Tiger",
+    "anchorText": "a flap on the side of the tiger folds down to reveal the keyboard of a small pipe organ",
+    "thumbnailURL": "https://upload.wikimedia.org/wikipedia/commons/5/5b/Tipu%27s_Tiger_front_view_2006AH4173.jpg",
+    "attribution": "Text from Wikipedia, CC BY-SA 4.0"
+  },
+  {
+    "id": "51df4f08-8c06-400e-9a08-e631d053d8e9",
+    "date": "2026-12-18",
+    "format": "tf",
+    "question": "The 19th-century craze for Spiritualism \u2014 s\u00e9ances and 'rapped' messages from the dead \u2014 began with two young sisters whose mysterious spirit raps were, by their own later confession, produced by cracking their toe joints.",
+    "choices": [
+      "True",
+      "False"
+    ],
+    "correctIndex": 0,
+    "articleTitle": "Fox sisters",
+    "articleURL": "https://en.wikipedia.org/wiki/Fox_sisters",
+    "anchorText": "the cracking of her toe joints was the source of the sound",
+    "thumbnailURL": "https://upload.wikimedia.org/wikipedia/commons/7/73/Mrs._Fish_and_the_Misses_Fox_LCCN2002710596_%28cropped%29.jpg",
+    "attribution": "Text from Wikipedia, CC BY-SA 4.0"
+  },
+  {
+    "id": "7939da2e-722d-43c0-8741-83681f3e4858",
+    "date": "2026-12-18",
+    "format": "four",
+    "question": "In medieval Europe, a Christian 'anchorite' committed to a particular form of extreme religious devotion. What was it?",
+    "choices": [
+      "Taking a one-year vow of silence that could then be renewed or ended at will",
+      "Wandering forever on an endless pilgrimage, never sleeping in the same town twice over",
+      "Living out in the open on top of a tall stone pillar, exposed to sun and storm",
+      "Being sealed for life into a cell beside a church, in a rite modelled on a funeral"
+    ],
+    "correctIndex": 3,
+    "articleTitle": "Anchorite",
+    "articleURL": "https://en.wikipedia.org/wiki/Anchorite",
+    "anchorText": "a religious rite of consecration that closely resembled the funeral rite",
+    "thumbnailURL": "https://upload.wikimedia.org/wikipedia/commons/f/f3/Anchorites_Skipton.JPG",
+    "attribution": "Text from Wikipedia, CC BY-SA 4.0"
+  },
+  {
+    "id": "37beffba-1998-4027-bf86-f52ba1bba0fe",
+    "date": "2026-12-18",
+    "format": "tf",
+    "question": "For most of the 14th century the head of the Catholic Church was based not in Rome but in the French city of Avignon, where seven popes in succession resided for nearly 70 years.",
+    "choices": [
+      "True",
+      "False"
+    ],
+    "correctIndex": 0,
+    "articleTitle": "Avignon Papacy",
+    "articleURL": "https://en.wikipedia.org/wiki/Avignon_Papacy",
+    "anchorText": "seven successive popes resided in Avignon",
+    "thumbnailURL": null,
+    "attribution": "Text from Wikipedia, CC BY-SA 4.0"
+  },
+  {
+    "id": "14e58754-7ed2-4f4d-a263-6a25d561a2bc",
+    "date": "2026-12-18",
+    "format": "two",
+    "question": "One of the very tallest mountains in the entire Solar System \u2014 a central peak roughly 20 km high, more than twice the height of Mount Everest \u2014 rises from the surface of what?",
+    "choices": [
+      "A small asteroid only a few hundred kilometres across",
+      "A major planet, namely Mars"
+    ],
+    "correctIndex": 0,
+    "articleTitle": "Rheasilvia",
+    "articleURL": "https://en.wikipedia.org/wiki/Rheasilvia",
+    "anchorText": "making it one of the tallest mountains known in the Solar System",
+    "thumbnailURL": "https://upload.wikimedia.org/wikipedia/commons/7/7b/Vesta_from_Dawn%2C_July_17.jpg",
+    "attribution": "Text from Wikipedia, CC BY-SA 4.0"
+  },
+  {
+    "id": "0520f960-1862-4406-9727-80918e2e382f",
+    "date": "2026-12-18",
+    "format": "four",
+    "question": "Charon, the large moon of Pluto, has an enormous dark reddish cap over its north pole. What is the leading explanation for it?",
+    "choices": [
+      "Gases that escaped from Pluto drifted over to Charon and were baked into reddish deposits",
+      "The slow rusting of iron-rich minerals that lie exposed across the frozen surface of the moon",
+      "A giant ancient impact that splashed red rock up from deep inside the moon",
+      "Red dust the moon swept up while passing through a belt of ancient comets"
+    ],
+    "correctIndex": 0,
+    "articleTitle": "Charon (moon)",
+    "articleURL": "https://en.wikipedia.org/wiki/Charon_(moon)",
+    "anchorText": "formed by condensation of gases that escaped from Pluto's atmosphere",
+    "thumbnailURL": "https://upload.wikimedia.org/wikipedia/commons/0/0e/Charon_in_True_Color_-_High-Res.png",
+    "attribution": "Text from Wikipedia, CC BY-SA 4.0"
+  },
+  {
+    "id": "ccb4cc65-7db1-4097-b010-fa373191758f",
+    "date": "2026-12-18",
+    "format": "tf",
+    "question": "Jupiter's Great Red Spot is famous, but Saturn has its own giant recurring storms \u2014 the 'Great White Spots' \u2014 which grow large enough to be seen from Earth through a telescope.",
+    "choices": [
+      "True",
+      "False"
+    ],
+    "correctIndex": 0,
+    "articleTitle": "Great White Spot",
+    "articleURL": "https://en.wikipedia.org/wiki/Great_White_Spot",
+    "anchorText": "periodic storms on the planet Saturn that are large enough to be visible from Earth by telescope",
+    "thumbnailURL": "https://upload.wikimedia.org/wikipedia/commons/b/bb/Major_Storm_On_Saturn.jpg",
+    "attribution": "Text from Wikipedia, CC BY-SA 4.0"
+  },
+  {
+    "id": "c953f062-1ed5-4730-a6e0-531bd9fda62c",
+    "date": "2026-12-18",
+    "format": "tf",
+    "question": "The 'Belt of Venus', a soft pink band seen in the sky during twilight, appears low toward the setting (or rising) sun, just above the point on the horizon where the sun has gone down.",
+    "choices": [
+      "True",
+      "False"
+    ],
+    "correctIndex": 1,
+    "articleTitle": "Belt of Venus",
+    "articleURL": "https://en.wikipedia.org/wiki/Belt_of_Venus",
+    "anchorText": "visible near the horizon during twilight, above the antisolar point",
+    "thumbnailURL": "https://upload.wikimedia.org/wikipedia/commons/0/06/Moon_and_red_blue_haze.jpg",
+    "attribution": "Text from Wikipedia, CC BY-SA 4.0"
+  },
+  {
+    "id": "e17dacfe-a509-4f7e-af0a-ba5764f95069",
+    "date": "2026-12-18",
+    "format": "four",
+    "question": "Nix, one of Pluto's small moons, is unusual among the moons of the Solar System in what way?",
+    "choices": [
+      "It is the only moon known to orbit its planet backwards, against the usual direction of travel",
+      "It tumbles chaotically, with no fixed day length, and can even flip its spin axis over",
+      "It is spiralling inward so quickly that it will crash into Pluto within a century",
+      "It is perfectly tidally locked, forever keeping one single face turned toward Pluto"
+    ],
+    "correctIndex": 1,
+    "articleTitle": "Nix (moon)",
+    "articleURL": "https://en.wikipedia.org/wiki/Nix_(moon)",
+    "anchorText": "Nix is not tidally locked and tumbles chaotically",
+    "thumbnailURL": "https://upload.wikimedia.org/wikipedia/commons/5/51/Nix_best_view.jpg",
+    "attribution": "Text from Wikipedia, CC BY-SA 4.0"
+  },
+  {
+    "id": "389ef136-555d-459b-8620-cfedbd9fd872",
+    "date": "2026-12-18",
+    "format": "tf",
+    "question": "The water opossum, or yapok, is the only living marsupial in which the male, as well as the female, has a pouch \u2014 he uses his to tuck his genitals away while swimming.",
+    "choices": [
+      "True",
+      "False"
+    ],
+    "correctIndex": 0,
+    "articleTitle": "Water opossum",
+    "articleURL": "https://en.wikipedia.org/wiki/Water_opossum",
+    "anchorText": "the only extant marsupial species in which both sexes have a pouch",
+    "thumbnailURL": "https://upload.wikimedia.org/wikipedia/commons/9/93/Yapok_%28Chironectes_minimus%29%2C_Uruguay%2C_1998.jpg",
+    "attribution": "Text from Wikipedia, CC BY-SA 4.0"
+  },
+  {
+    "id": "03c71952-aec3-4067-baab-eddf42de887d",
+    "date": "2026-12-18",
+    "format": "four",
+    "question": "In the marine green spoonworm (Bonellia viridis), what decides whether a larva grows up to be male or female?",
+    "choices": [
+      "Where it settles: alone on the seabed it becomes female, but landing on a female makes it male",
+      "The particular combination of sex chromosomes it inherits from its two parents, exactly as in people",
+      "The temperature of the surrounding sea water during the larva's early development",
+      "Whether its egg happened to be fertilised by a single sperm or instead by two"
+    ],
+    "correctIndex": 0,
+    "articleTitle": "Bonellia viridis",
+    "articleURL": "https://en.wikipedia.org/wiki/Bonellia_viridis",
+    "anchorText": "come in contact with the bonellin in the skin of an adult female",
+    "thumbnailURL": "https://upload.wikimedia.org/wikipedia/commons/b/b3/Bon%C3%A9lie_%28Bonellia_viridis%29_PC301461.JPG",
+    "attribution": "Text from Wikipedia, CC BY-SA 4.0"
+  },
+  {
+    "id": "8a178fba-75ed-4513-b8e3-1263dd0ec93a",
+    "date": "2026-12-18",
+    "format": "four",
+    "question": "The glowing beetle larva known as the 'railroad worm' is unusual among the world's light-producing creatures because it can do what?",
+    "choices": [
+      "Glow brightly enough for a person to comfortably read a book by its light alone",
+      "Glow only while it is fully submerged in cold, fast-running mountain stream water at night",
+      "Glow in two colours at once \u2014 green lights down its sides and red lights on its head",
+      "Glow a vivid blue, the single and only land animal that is known to be able to"
+    ],
+    "correctIndex": 2,
+    "articleTitle": "Railroad worm",
+    "articleURL": "https://en.wikipedia.org/wiki/Railroad_worm",
+    "anchorText": "characterized by the possession of two different colors of bioluminescence",
+    "thumbnailURL": "https://upload.wikimedia.org/wikipedia/commons/6/67/Railroad_worm.jpg",
+    "attribution": "Text from Wikipedia, CC BY-SA 4.0"
+  },
+  {
+    "id": "a0e11918-27b7-433b-9abf-af3342be466c",
+    "date": "2026-12-18",
+    "format": "tf",
+    "question": "One small Ecuadorian bat has a tongue about one and a half times the length of its whole body \u2014 so long that, with no room to keep it in its head, the bat stows it down inside its rib cage.",
+    "choices": [
+      "True",
+      "False"
+    ],
+    "correctIndex": 0,
+    "articleTitle": "Tube-lipped nectar bat",
+    "articleURL": "https://en.wikipedia.org/wiki/Tube-lipped_nectar_bat",
+    "anchorText": "The base of the tongue is in the bat's rib cage",
+    "thumbnailURL": null,
+    "attribution": "Text from Wikipedia, CC BY-SA 4.0"
+  },
+  {
+    "id": "ae40468e-4a1f-4fb1-9fc6-eb4949e5842e",
+    "date": "2026-12-18",
+    "format": "tf",
+    "question": "To hunt in the murky rivers where it lives, the South Asian river dolphin relies on an unusually large and sharp pair of eyes.",
+    "choices": [
+      "True",
+      "False"
+    ],
+    "correctIndex": 1,
+    "articleTitle": "South Asian river dolphin",
+    "articleURL": "https://en.wikipedia.org/wiki/South_Asian_river_dolphin",
+    "anchorText": "their tiny eyes having flattened corneas and no lens",
+    "thumbnailURL": "https://upload.wikimedia.org/wikipedia/commons/8/81/Ganges_River_Dolphin_cropped.jpg",
+    "attribution": "Text from Wikipedia, CC BY-SA 4.0"
+  }
+]
