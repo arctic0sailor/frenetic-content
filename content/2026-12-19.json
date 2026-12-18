@@ -1,0 +1,120 @@
+[
+  {
+    "id": "7441aeec-67fc-4b97-b235-2f0bd9a8696b",
+    "date": "2026-12-19",
+    "format": "four",
+    "question": "A shimmering purple ribbon of light in the night sky, studied by scientists since 2016, carries the official name 'STEVE'. Where did that name come from?",
+    "choices": [
+      "It was a joke name borrowed from an animated film, and only later made into an acronym",
+      "It honours Steve Donovan, the physicist who first worked out what the ribbon was",
+      "It is an old Scandinavian word for 'sky-fire' long used by aurora watchers up north",
+      "It stands for Swarm, the European satellite that first picked the ribbon out from up in orbit above"
+    ],
+    "correctIndex": 0,
+    "articleTitle": "STEVE",
+    "articleURL": "https://en.wikipedia.org/wiki/STEVE",
+    "anchorText": "in reference to Over the Hedge, an animated comedy movie",
+    "thumbnailURL": "https://upload.wikimedia.org/wikipedia/commons/1/1c/Optical_Steve.jpg",
+    "attribution": "Text from Wikipedia, CC BY-SA 4.0"
+  },
+  {
+    "id": "7de1da0a-f985-4959-9b7f-27824407dd6a",
+    "date": "2026-12-19",
+    "format": "tf",
+    "question": "Even on a clear moonless night far from all artificial lights, and with the light of every star mathematically removed, the sky would still not be perfectly black \u2014 the air itself gives off a faint glow.",
+    "choices": [
+      "True",
+      "False"
+    ],
+    "correctIndex": 0,
+    "articleTitle": "Airglow",
+    "articleURL": "https://en.wikipedia.org/wiki/Airglow",
+    "anchorText": "causes the night sky never to be completely dark",
+    "thumbnailURL": "https://upload.wikimedia.org/wikipedia/commons/5/51/Airglow_in_Auvergne_%28France%29_on_13th_of_August_2015.jpg",
+    "attribution": "Text from Wikipedia, CC BY-SA 4.0"
+  },
+  {
+    "id": "08b03f8f-7cf9-4fc1-94fc-5b8103218fe0",
+    "date": "2026-12-19",
+    "format": "four",
+    "question": "Australia's 'magnetic termites' build tall, flat, wedge-shaped mounds that all point the same way, lined up north\u2013south. Why are the mounds oriented like this?",
+    "choices": [
+      "The termites sense Earth's magnetic field and use the aligned mounds to find their way home",
+      "The thin edge faces the midday sun to limit heat; the broad faces warm morning and evening",
+      "It lines the mounds up end-on to the prevailing wind so storms cannot blow them over",
+      "It aims each mound at the nearest water so the colony can always find its way to drink"
+    ],
+    "correctIndex": 1,
+    "articleTitle": "Amitermes meridionalis",
+    "articleURL": "https://en.wikipedia.org/wiki/Amitermes_meridionalis",
+    "anchorText": "exposing less surface to the sun at midday when the nest might overheat",
+    "thumbnailURL": "https://upload.wikimedia.org/wikipedia/commons/3/3b/Flickr_-_brewbooks_-_Magnetic_Termite_mound_-_Litchfield_National_Park.jpg",
+    "attribution": "Text from Wikipedia, CC BY-SA 4.0"
+  },
+  {
+    "id": "4b5bea91-28ac-4b85-a738-c550e4cceda2",
+    "date": "2026-12-19",
+    "format": "four",
+    "question": "The California grunion, a small ocean fish, is famous for a very unusual way of spawning. What does it do?",
+    "choices": [
+      "It swims far up freshwater rivers, like a salmon, to lay its eggs well inland",
+      "It builds a raft of bubbles and guards the floating eggs at the open sea surface",
+      "It rides the waves right up onto the beach and lays its eggs in the wet sand",
+      "It holds its fertilised eggs inside its mouth until the day that they hatch"
+    ],
+    "correctIndex": 2,
+    "articleTitle": "Grunion",
+    "articleURL": "https://en.wikipedia.org/wiki/Grunion",
+    "anchorText": "they ride waves up onto sandy beaches, where females dig their tails into the sand",
+    "thumbnailURL": "https://upload.wikimedia.org/wikipedia/commons/e/e9/Leuresthes_tenuis.jpg",
+    "attribution": "Text from Wikipedia, CC BY-SA 4.0"
+  },
+  {
+    "id": "76dc6764-6532-4774-a766-5f9ae4b6433f",
+    "date": "2026-12-19",
+    "format": "tf",
+    "question": "Before computers, an engineer could find the exact area of any irregular blob or region on a map using a simple mechanical instrument that calculated the area purely by being traced once around the shape's outline.",
+    "choices": [
+      "True",
+      "False"
+    ],
+    "correctIndex": 0,
+    "articleTitle": "Planimeter",
+    "articleURL": "https://en.wikipedia.org/wiki/Planimeter",
+    "anchorText": "determine the area of an arbitrary two-dimensional shape",
+    "thumbnailURL": null,
+    "attribution": "Text from Wikipedia, CC BY-SA 4.0"
+  },
+  {
+    "id": "d7c5fed6-f3db-4cac-81be-439700f81ef4",
+    "date": "2026-12-19",
+    "format": "tf",
+    "question": "A HEAT (high-explosive anti-tank) 'shaped charge' defeats armour by firing a jet of molten metal that literally melts its way through the steel plate.",
+    "choices": [
+      "True",
+      "False"
+    ],
+    "correctIndex": 1,
+    "articleTitle": "Shaped charge",
+    "articleURL": "https://en.wikipedia.org/wiki/Shaped_charge",
+    "anchorText": "the jet from a shaped charge does not melt its way through armor",
+    "thumbnailURL": "https://upload.wikimedia.org/wikipedia/commons/0/0c/CumulativeHead.png",
+    "attribution": "Text from Wikipedia, CC BY-SA 4.0"
+  },
+  {
+    "id": "6941944a-8951-4f91-be70-33c069c24dba",
+    "date": "2026-12-19",
+    "format": "tf",
+    "question": "In the Bessemer process for making steel, blowing a blast of cold air up through the molten iron chills the metal, so extra fuel has to be burned to stop it from solidifying.",
+    "choices": [
+      "True",
+      "False"
+    ],
+    "correctIndex": 1,
+    "articleTitle": "Bessemer process",
+    "articleURL": "https://en.wikipedia.org/wiki/Bessemer_process",
+    "anchorText": "raises the temperature of the iron mass and keeps it molten",
+    "thumbnailURL": "https://upload.wikimedia.org/wikipedia/commons/6/61/Bessemer_converter.jpg",
+    "attribution": "Text from Wikipedia, CC BY-SA 4.0"
+  }
+]
