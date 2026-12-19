@@ -1,0 +1,220 @@
+[
+  {
+    "id": "f783bf85-b7b9-4b38-be33-50f746bb2357",
+    "date": "2026-12-20",
+    "format": "tf",
+    "question": "A small deep-sea fish called the fangtooth has teeth so long that it cannot fully close its mouth, and it has evolved a pair of sockets beside its brain to hold the longest teeth when its jaws shut.",
+    "choices": [
+      "True",
+      "False"
+    ],
+    "correctIndex": 0,
+    "articleTitle": "Fangtooth",
+    "articleURL": "https://en.wikipedia.org/wiki/Fangtooth",
+    "anchorText": "evolved a pair of opposing sockets on either side of the brain to accommodate the teeth",
+    "thumbnailURL": "https://upload.wikimedia.org/wikipedia/commons/8/8e/Anoplogaster_cornuta_2012.jpg",
+    "attribution": "Text from Wikipedia, CC BY-SA 4.0"
+  },
+  {
+    "id": "55edcc64-c2eb-409a-8f40-10976908acd5",
+    "date": "2026-12-20",
+    "format": "two",
+    "question": "The hellbender, North America's largest salamander, lives its whole life underwater in cold streams. How does this big amphibian take in most of its oxygen?",
+    "choices": [
+      "Through its skin, absorbed across the loose folds along its sides",
+      "Through feathery external gills that it keeps for its entire life"
+    ],
+    "correctIndex": 0,
+    "articleTitle": "Hellbender",
+    "articleURL": "https://en.wikipedia.org/wiki/Hellbender",
+    "anchorText": "respiration through cutaneous gas exchange via capillaries found in its lateral skin folds",
+    "thumbnailURL": "https://upload.wikimedia.org/wikipedia/commons/8/87/Hellbender.jpg",
+    "attribution": "Text from Wikipedia, CC BY-SA 4.0"
+  },
+  {
+    "id": "275e2ad3-c907-413a-b95f-0ae86eb40056",
+    "date": "2026-12-20",
+    "format": "tf",
+    "question": "Clark's nutcracker, a mountain bird, buries thousands of pine seeds each autumn and then relies purely on its keen sense of smell to sniff them out again from under the winter snow.",
+    "choices": [
+      "True",
+      "False"
+    ],
+    "correctIndex": 1,
+    "articleTitle": "Clark's nutcracker",
+    "articleURL": "https://en.wikipedia.org/wiki/Clark%27s_nutcracker",
+    "anchorText": "retrieving them in the winter and spring by memory",
+    "thumbnailURL": "https://upload.wikimedia.org/wikipedia/commons/f/f1/Clark%27s_Nutcracker_Rocky_Mountain_National_Park-1.jpg",
+    "attribution": "Text from Wikipedia, CC BY-SA 4.0"
+  },
+  {
+    "id": "f90b2ab4-1925-4b2b-85c8-bd3d4a68a90c",
+    "date": "2026-12-20",
+    "format": "tf",
+    "question": "The jabuticaba, a Brazilian fruit tree, grows its round, grape-like fruit directly on the surface of its trunk and main branches, rather than out among the leaves and twigs.",
+    "choices": [
+      "True",
+      "False"
+    ],
+    "correctIndex": 0,
+    "articleTitle": "Plinia cauliflora",
+    "articleURL": "https://en.wikipedia.org/wiki/Plinia_cauliflora",
+    "anchorText": "fruit grows directly on the trunk of the tree",
+    "thumbnailURL": "https://upload.wikimedia.org/wikipedia/commons/e/ea/Jabuticaba_%28do_tupi_%C3%AEabotikaba%2C_%27gordura_de_jabuti%27%29_07.jpg",
+    "attribution": "Text from Wikipedia, CC BY-SA 4.0"
+  },
+  {
+    "id": "e40f6641-c4e2-49ab-a5ff-88d553164e4b",
+    "date": "2026-12-20",
+    "format": "tf",
+    "question": "There is a rare mushroom that, as it splits open to release its spores, can give off an audible hissing sound and a visible puff of smoke-like spores.",
+    "choices": [
+      "True",
+      "False"
+    ],
+    "correctIndex": 0,
+    "articleTitle": "Chorioactis",
+    "articleURL": "https://en.wikipedia.org/wiki/Chorioactis",
+    "anchorText": "a distinct hissing sound and the release of a smoky cloud of spores",
+    "thumbnailURL": "https://upload.wikimedia.org/wikipedia/commons/1/18/Devil%27s_cigar_Chorioactis_geaster.jpg",
+    "attribution": "Text from Wikipedia, CC BY-SA 4.0"
+  },
+  {
+    "id": "ab9a7b0b-d5ad-4a28-9f75-f34cafb47701",
+    "date": "2026-12-20",
+    "format": "four",
+    "question": "Bird's nest fungi keep their spore packets in tiny cup-shaped 'nests' that look as if they are full of little eggs. How are these 'eggs' usually scattered to spread the fungus?",
+    "choices": [
+      "The cup slowly builds up pressure and shoots them out with a pop",
+      "Passing birds mistake them for food and carry them away",
+      "Falling raindrops splash them up and out of the little cup",
+      "Gusts of wind catch them and lift them out of the cup"
+    ],
+    "correctIndex": 2,
+    "articleTitle": "Nidulariaceae",
+    "articleURL": "https://en.wikipedia.org/wiki/Nidulariaceae",
+    "anchorText": "When a raindrop hits one at the right angle",
+    "thumbnailURL": "https://upload.wikimedia.org/wikipedia/commons/6/64/Bird%27s_nest_fungi_-_context.jpg",
+    "attribution": "Text from Wikipedia, CC BY-SA 4.0"
+  },
+  {
+    "id": "c2650794-0b64-418b-b619-e881651959e0",
+    "date": "2026-12-20",
+    "format": "four",
+    "question": "James Watt's firm needed to turn a steam engine's back-and-forth beam into spinning rotation. Why did they adopt the awkward 'sun and planet' gear instead of a simple crank?",
+    "choices": [
+      "The ordinary crank had simply not been invented anywhere in the world yet",
+      "A crank could not cope with the engine's great power and would soon snap",
+      "The gear ran almost silently, as the local factory law then required",
+      "A rival already held the patent on the crank, so they worked around it"
+    ],
+    "correctIndex": 3,
+    "articleTitle": "Sun and planet gear",
+    "articleURL": "https://en.wikipedia.org/wiki/Sun_and_planet_gear",
+    "anchorText": "invented to bypass the patent on the crank, already held by James Pickard",
+    "thumbnailURL": "https://upload.wikimedia.org/wikipedia/commons/2/24/Flywheel_of_the_Boulton-Watt_steam_engine_%284803665199%29.jpg",
+    "attribution": "Text from Wikipedia, CC BY-SA 4.0"
+  },
+  {
+    "id": "777d9de8-4630-4464-944e-a89b3e258b1f",
+    "date": "2026-12-20",
+    "format": "two",
+    "question": "In a traditional mechanical film projector, how does the strip of film actually travel past the lens to produce the illusion of smooth motion?",
+    "choices": [
+      "It glides past the lens at a perfectly even, continuous speed",
+      "It stops dead on each frame for an instant, then jerks on to the next"
+    ],
+    "correctIndex": 1,
+    "articleTitle": "Geneva drive",
+    "articleURL": "https://en.wikipedia.org/wiki/Geneva_drive",
+    "anchorText": "the film is pulled through an exposure gate with periodic starts and stops",
+    "thumbnailURL": null,
+    "attribution": "Text from Wikipedia, CC BY-SA 4.0"
+  },
+  {
+    "id": "3e257635-8ea4-4a86-bafa-b963e30f48e6",
+    "date": "2026-12-20",
+    "format": "tf",
+    "question": "The tide tables used to choose the exact timing of the 1944 D-Day landings were produced by a mechanical analog computer, a contraption of pulleys, gears and wires, rather than purely by hand.",
+    "choices": [
+      "True",
+      "False"
+    ],
+    "correctIndex": 0,
+    "articleTitle": "Tide-predicting machine",
+    "articleURL": "https://en.wikipedia.org/wiki/Tide-predicting_machine",
+    "anchorText": "used to predict tides for the D-Day Normandy landings",
+    "thumbnailURL": "https://upload.wikimedia.org/wikipedia/commons/d/d7/DSCN1739-thomson-tide-machine.jpg",
+    "attribution": "Text from Wikipedia, CC BY-SA 4.0"
+  },
+  {
+    "id": "4a1647f9-8589-4301-b4f7-7b868acb286d",
+    "date": "2026-12-20",
+    "format": "four",
+    "question": "The Roman Lycurgus Cup glows green when lit from the front but red when lit from behind. What inside the glass produces this colour switch?",
+    "choices": [
+      "A thin wash of coloured enamel painted on its inner surface",
+      "Traces of uranium that quietly fluoresce under bright light",
+      "Minute particles of gold and silver scattered through the glass",
+      "Several layers of differently tinted glass fused tightly together"
+    ],
+    "correctIndex": 2,
+    "articleTitle": "Dichroic glass",
+    "articleURL": "https://en.wikipedia.org/wiki/Dichroic_glass",
+    "anchorText": "colloidal gold and silver particles dispersed in the glass matrix",
+    "thumbnailURL": "https://upload.wikimedia.org/wikipedia/commons/3/30/Dichroic_glass_pendant.jpg",
+    "attribution": "Text from Wikipedia, CC BY-SA 4.0"
+  },
+  {
+    "id": "5cd524b0-17de-46bf-8ef5-b02212d4c4d4",
+    "date": "2026-12-20",
+    "format": "four",
+    "question": "India's Lonar Lake sits in an almost perfectly circular crater punched into a plateau of ancient volcanic basalt. What formed the crater?",
+    "choices": [
+      "A meteorite slamming into the ground at high speed",
+      "A violent eruption of the underlying volcanic rock",
+      "The collapse of a hollowed-out underground cavern",
+      "Large-scale digging and earthworks by ancient people"
+    ],
+    "correctIndex": 0,
+    "articleTitle": "Lonar Lake",
+    "articleURL": "https://en.wikipedia.org/wiki/Lonar_Lake",
+    "anchorText": "It occupies an impact crater formed by a hypervelocity meteorite impact",
+    "thumbnailURL": "https://upload.wikimedia.org/wikipedia/commons/8/82/Lonar_Crater%2C_Panorama.jpg",
+    "attribution": "Text from Wikipedia, CC BY-SA 4.0"
+  },
+  {
+    "id": "dec42864-625e-4ad8-8330-48499c839afc",
+    "date": "2026-12-20",
+    "format": "tf",
+    "question": "Lake Vanda in Antarctica is capped by ice all year round, yet far below the surface it holds a layer of water that is several times saltier than seawater, and saltier even than the Dead Sea.",
+    "choices": [
+      "True",
+      "False"
+    ],
+    "correctIndex": 0,
+    "articleTitle": "Lake Vanda",
+    "articleURL": "https://en.wikipedia.org/wiki/Lake_Vanda",
+    "anchorText": "more than the salinity of the Dead Sea",
+    "thumbnailURL": "https://upload.wikimedia.org/wikipedia/commons/8/8b/Lake_Vanda_Landsat_7_image.jpg",
+    "attribution": "Text from Wikipedia, CC BY-SA 4.0"
+  },
+  {
+    "id": "74eb14fa-4a90-4849-8b53-c69063b45a08",
+    "date": "2026-12-20",
+    "format": "four",
+    "question": "China's Qiantang River is famous for a spectacle that locals call the 'Silver Dragon'. What is it?",
+    "choices": [
+      "A fierce whirlpool that spins up where the river finally empties into the sea",
+      "A seasonal waterfall that appears only after the heavy monsoon rains",
+      "A surging wall of tidal water that rushes far upstream against the current",
+      "A dense silver fog that rolls up the river valley at every dawn"
+    ],
+    "correctIndex": 2,
+    "articleTitle": "Qiantang River",
+    "articleURL": "https://en.wikipedia.org/wiki/Qiantang_River",
+    "anchorText": "the world's largest tidal bore",
+    "thumbnailURL": "https://upload.wikimedia.org/wikipedia/commons/0/0d/Qiantang_River_Bridge_DJI_0575_%282%29.jpg",
+    "attribution": "Text from Wikipedia, CC BY-SA 4.0"
+  }
+]
