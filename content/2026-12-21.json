@@ -1,0 +1,72 @@
+[
+  {
+    "id": "64292536-128f-4e30-a393-265da0741e82",
+    "date": "2026-12-21",
+    "format": "four",
+    "question": "In linguistics, what exactly is a 'ghost word'?",
+    "choices": [
+      "A word that got into a dictionary purely through an error and never truly existed",
+      "A word deliberately planted in a published dictionary to catch anyone who copies it",
+      "A word that has completely died out and is no longer used by anyone today",
+      "A word that is written down but, by long convention, is never spoken aloud"
+    ],
+    "correctIndex": 0,
+    "articleTitle": "Ghost word",
+    "articleURL": "https://en.wikipedia.org/wiki/Ghost_word",
+    "anchorText": "it had not previously had any meaning or been used intentionally",
+    "thumbnailURL": null,
+    "attribution": "Text from Wikipedia, CC BY-SA 4.0"
+  },
+  {
+    "id": "fd4339f7-9d0d-4fd3-9134-418a1e42db14",
+    "date": "2026-12-21",
+    "format": "four",
+    "question": "The Van de Graaff generator is a science-museum favourite for making people's hair stand on end. What was it originally built to do?",
+    "choices": [
+      "Supply the enormous voltages needed to drive early particle accelerators",
+      "Demonstrate static electricity to big crowds of schoolchildren and museum visitors",
+      "Generate the high voltage inside the earliest television picture tubes",
+      "Apply an electric charge so paint would spray evenly onto car bodies"
+    ],
+    "correctIndex": 0,
+    "articleTitle": "Van de Graaff generator",
+    "articleURL": "https://en.wikipedia.org/wiki/Van_de_Graaff_generator",
+    "anchorText": "a power source for particle accelerators",
+    "thumbnailURL": "https://upload.wikimedia.org/wikipedia/commons/3/3b/Bendgenratoro-kun.JPG",
+    "attribution": "Text from Wikipedia, CC BY-SA 4.0"
+  },
+  {
+    "id": "a05f0364-35f5-407b-aabe-faa15b6827a1",
+    "date": "2026-12-21",
+    "format": "tf",
+    "question": "The nickel\u2013iron (Edison) battery is notoriously delicate: overcharging or short-circuiting it quickly wrecks the cells, so it rarely lasts more than a year or two.",
+    "choices": [
+      "True",
+      "False"
+    ],
+    "correctIndex": 1,
+    "articleTitle": "Nickel\u2013iron battery",
+    "articleURL": "https://en.wikipedia.org/wiki/Nickel%E2%80%93iron_battery",
+    "anchorText": "a very robust battery which is tolerant of abuse",
+    "thumbnailURL": "https://upload.wikimedia.org/wikipedia/commons/b/bd/Thomas_Edison%27s_nickel%E2%80%93iron_batteries.jpg",
+    "attribution": "Text from Wikipedia, CC BY-SA 4.0"
+  },
+  {
+    "id": "c19e91ec-d490-4cfb-bd85-f1f69cd178c2",
+    "date": "2026-12-21",
+    "format": "four",
+    "question": "A structure called an 'air well' was devised to supply drinking water in dry places. How is it meant to work?",
+    "choices": [
+      "By digging deep enough to tap a hidden underground river far below",
+      "By chilling a surface so moisture in the air condenses onto it as dew",
+      "By funnelling the drifting morning fog along channels into a covered cistern",
+      "By splitting water out of desert rock using concentrated solar heat"
+    ],
+    "correctIndex": 1,
+    "articleTitle": "Air well (condenser)",
+    "articleURL": "https://en.wikipedia.org/wiki/Air_well_(condenser)",
+    "anchorText": "collects water by promoting the condensation of moisture from air",
+    "thumbnailURL": "https://upload.wikimedia.org/wikipedia/commons/3/37/Puits_aerien_knappen_trans_83_00.jpg",
+    "attribution": "Text from Wikipedia, CC BY-SA 4.0"
+  }
+]
