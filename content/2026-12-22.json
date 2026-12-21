@@ -1,0 +1,98 @@
+[
+  {
+    "id": "41904711-a52d-4409-8ba1-c464d48c2e6f",
+    "date": "2026-12-22",
+    "format": "tf",
+    "question": "Long-distance 'telegraph' networks that relayed messages across a whole country only became possible once people learned to send signals as electricity through wires.",
+    "choices": [
+      "True",
+      "False"
+    ],
+    "correctIndex": 1,
+    "articleTitle": "Optical telegraph",
+    "articleURL": "https://en.wikipedia.org/wiki/Optical_telegraph",
+    "anchorText": "much faster than post riders for conveying a message over long distances",
+    "thumbnailURL": "https://upload.wikimedia.org/wikipedia/commons/9/94/OptischerTelegraf.jpg",
+    "attribution": "Text from Wikipedia, CC BY-SA 4.0"
+  },
+  {
+    "id": "81531327-6167-404b-9553-67e2cf0e802a",
+    "date": "2026-12-22",
+    "format": "two",
+    "question": "In Siena's famous Palio horse race, a horse that throws off its jockey partway through the race:",
+    "choices": [
+      "is immediately out of the running",
+      "can still go on to win the race"
+    ],
+    "correctIndex": 1,
+    "articleTitle": "Palio di Siena",
+    "articleURL": "https://en.wikipedia.org/wiki/Palio_di_Siena",
+    "anchorText": "A horse is not required to have a rider to win the race",
+    "thumbnailURL": "https://upload.wikimedia.org/wikipedia/commons/f/f1/Palio_di_Siena_2008_%282%29.jpg",
+    "attribution": "Text from Wikipedia, CC BY-SA 4.0"
+  },
+  {
+    "id": "24125bd9-c005-4014-9f28-d1af8f4597e9",
+    "date": "2026-12-22",
+    "format": "two",
+    "question": "The handpan \u2014 the UFO-shaped melodic steel instrument you see street musicians play \u2014 was first invented:",
+    "choices": [
+      "centuries ago, as a traditional folk instrument",
+      "around the year 2000, in Switzerland"
+    ],
+    "correctIndex": 1,
+    "articleTitle": "Hang (instrument)",
+    "articleURL": "https://en.wikipedia.org/wiki/Hang_(instrument)",
+    "anchorText": "The Hang was developed in 2000 by Felix Rohner",
+    "thumbnailURL": "https://upload.wikimedia.org/wikipedia/commons/a/a3/Panart-freies-integrales-hang.jpg",
+    "attribution": "Text from Wikipedia, CC BY-SA 4.0"
+  },
+  {
+    "id": "3e7cda6f-aad3-4537-bf95-65f0e895cbab",
+    "date": "2026-12-22",
+    "format": "tf",
+    "question": "There is a plant whose leaves, when chewed, temporarily switch off only your ability to taste sweetness \u2014 so sugar tastes of almost nothing \u2014 while salty, sour and bitter still work normally.",
+    "choices": [
+      "True",
+      "False"
+    ],
+    "correctIndex": 0,
+    "articleTitle": "Gymnema sylvestre",
+    "articleURL": "https://en.wikipedia.org/wiki/Gymnema_sylvestre",
+    "anchorText": "temporarily suppress the taste of sweetness",
+    "thumbnailURL": "https://upload.wikimedia.org/wikipedia/commons/8/8f/Gymnema_sylvestre_R.Br_-_Flickr_-_lalithamba.jpg",
+    "attribution": "Text from Wikipedia, CC BY-SA 4.0"
+  },
+  {
+    "id": "0a9a898e-4dab-4bd2-b6d8-2173f299916c",
+    "date": "2026-12-22",
+    "format": "tf",
+    "question": "Newborn babies, of either sex, sometimes secrete milk from their breasts in the days after birth.",
+    "choices": [
+      "True",
+      "False"
+    ],
+    "correctIndex": 0,
+    "articleTitle": "Witch's milk",
+    "articleURL": "https://en.wikipedia.org/wiki/Witch%27s_milk",
+    "anchorText": "milk secreted from the breasts of some newborn human infants of either sex",
+    "thumbnailURL": null,
+    "attribution": "Text from Wikipedia, CC BY-SA 4.0"
+  },
+  {
+    "id": "d817c954-e317-4c8c-96cb-932880bdeecd",
+    "date": "2026-12-22",
+    "format": "tf",
+    "question": "The human brain has a small region that deliberately sits outside the protective blood-brain barrier, so it can sample the blood for poisons and trigger vomiting.",
+    "choices": [
+      "True",
+      "False"
+    ],
+    "correctIndex": 0,
+    "articleTitle": "Area postrema",
+    "articleURL": "https://en.wikipedia.org/wiki/Area_postrema",
+    "anchorText": "detects toxins in the blood and acts as a vomit-inducing center",
+    "thumbnailURL": "https://upload.wikimedia.org/wikipedia/commons/7/77/Gray709.png",
+    "attribution": "Text from Wikipedia, CC BY-SA 4.0"
+  }
+]
