@@ -1,0 +1,134 @@
+[
+  {
+    "id": "df389591-7ef0-40a6-9a3d-0a577d2bad18",
+    "date": "2026-12-23",
+    "format": "tf",
+    "question": "Just as the quadratic formula solves every second-degree equation, there is a general formula (using only roots and arithmetic) that solves every fifth-degree polynomial equation.",
+    "choices": [
+      "True",
+      "False"
+    ],
+    "correctIndex": 1,
+    "articleTitle": "Abel\u2013Ruffini theorem",
+    "articleURL": "https://en.wikipedia.org/wiki/Abel%E2%80%93Ruffini_theorem",
+    "anchorText": "there is no solution in radicals to general polynomial equations of degree five or higher",
+    "thumbnailURL": null,
+    "attribution": "Text from Wikipedia, CC BY-SA 4.0"
+  },
+  {
+    "id": "db8849de-d0b7-47d9-bf68-685c1c8572ed",
+    "date": "2026-12-23",
+    "format": "tf",
+    "question": "There is a genuine prime number, nicknamed after a demon, that has 666 sitting at its exact center flanked by zeros.",
+    "choices": [
+      "True",
+      "False"
+    ],
+    "correctIndex": 0,
+    "articleTitle": "Belphegor's prime",
+    "articleURL": "https://en.wikipedia.org/wiki/Belphegor%27s_prime",
+    "anchorText": "Belphegor's prime is the palindromic prime number",
+    "thumbnailURL": null,
+    "attribution": "Text from Wikipedia, CC BY-SA 4.0"
+  },
+  {
+    "id": "a380a199-0544-428c-a567-3cc3fa218105",
+    "date": "2026-12-23",
+    "format": "two",
+    "question": "Traditional English 'change ringing' on a tower's church bells produces:",
+    "choices": [
+      "Ever-changing mathematical sequences, not recognisable tunes",
+      "Familiar, recognisable melodies and hymn tunes"
+    ],
+    "correctIndex": 0,
+    "articleTitle": "Change ringing",
+    "articleURL": "https://en.wikipedia.org/wiki/Change_ringing",
+    "anchorText": "bell music which cannot be discerned as a conventional melody",
+    "thumbnailURL": "https://upload.wikimedia.org/wikipedia/commons/c/c3/Bob_Minor_peal_plaque_in_SS_Peter_and_Paul%27s_Church%2C_Chatteris%2C_Cambridgeshire.jpg",
+    "attribution": "Text from Wikipedia, CC BY-SA 4.0"
+  },
+  {
+    "id": "f7bdb45b-6f4a-401e-ade0-adb111ca45c4",
+    "date": "2026-12-23",
+    "format": "tf",
+    "question": "There is a genuine number system in which multiplication is not associative \u2014 meaning (a\u00d7b)\u00d7c can give a different answer from a\u00d7(b\u00d7c).",
+    "choices": [
+      "True",
+      "False"
+    ],
+    "correctIndex": 0,
+    "articleTitle": "Octonion",
+    "articleURL": "https://en.wikipedia.org/wiki/Octonion",
+    "anchorText": "the octonions are not associative so the product of octonions depends on the order",
+    "thumbnailURL": null,
+    "attribution": "Text from Wikipedia, CC BY-SA 4.0"
+  },
+  {
+    "id": "d33a2a9d-d7d9-48fb-af5f-3fa0f5ce58e5",
+    "date": "2026-12-23",
+    "format": "tf",
+    "question": "In shogi (Japanese chess), just as in Western chess, a piece once captured is gone for good and can never come back onto the board.",
+    "choices": [
+      "True",
+      "False"
+    ],
+    "correctIndex": 1,
+    "articleTitle": "Shogi",
+    "articleURL": "https://en.wikipedia.org/wiki/Shogi",
+    "anchorText": "dropped back into the game on a future turn",
+    "thumbnailURL": "https://upload.wikimedia.org/wikipedia/commons/5/5c/Shogi_board_pieces_and_komadai.jpg",
+    "attribution": "Text from Wikipedia, CC BY-SA 4.0"
+  },
+  {
+    "id": "ff735a95-e9d0-48cb-9521-82b78eee5325",
+    "date": "2026-12-23",
+    "format": "four",
+    "question": "Prader\u2013Willi and Angelman are two very different syndromes that can both arise from a fault in the same stretch of chromosome 15. What determines which one results?",
+    "choices": [
+      "The biological sex of the affected child",
+      "Whether it was inherited from father or mother",
+      "Whether the child was one of twins born together",
+      "The age of the mother at the time of birth"
+    ],
+    "correctIndex": 1,
+    "articleTitle": "Prader\u2013Willi syndrome",
+    "articleURL": "https://en.wikipedia.org/wiki/Prader%E2%80%93Willi_syndrome",
+    "anchorText": "or two copies are from the father",
+    "thumbnailURL": "https://upload.wikimedia.org/wikipedia/commons/0/00/Pws.jpg",
+    "attribution": "Text from Wikipedia, CC BY-SA 4.0"
+  },
+  {
+    "id": "69cf6598-fa61-4e76-b1ff-02070cd852c2",
+    "date": "2026-12-23",
+    "format": "two",
+    "question": "When a cow gives birth to mixed-sex twins (a bull calf and a heifer calf), the female calf is usually born:",
+    "choices": [
+      "Normal and able to breed, like any heifer",
+      "Sterile, unable to breed"
+    ],
+    "correctIndex": 1,
+    "articleTitle": "Freemartin",
+    "articleURL": "https://en.wikipedia.org/wiki/Freemartin",
+    "anchorText": "sterile cows being born as twins to bulls",
+    "thumbnailURL": "https://upload.wikimedia.org/wikipedia/commons/7/71/Portrait_of_a_Freemartin.JPG",
+    "attribution": "Text from Wikipedia, CC BY-SA 4.0"
+  },
+  {
+    "id": "6fd53858-aba0-4b4f-86ed-2db630b4acf9",
+    "date": "2026-12-23",
+    "format": "four",
+    "question": "Under the right damp, airless burial conditions, a corpse's body fat can slowly turn into what?",
+    "choices": [
+      "A brittle, chalk-like mineral",
+      "A dark, tar-like resin",
+      "A soap-like, waxy substance",
+      "A fine crystalline powder"
+    ],
+    "correctIndex": 2,
+    "articleTitle": "Adipocere",
+    "articleURL": "https://en.wikipedia.org/wiki/Adipocere",
+    "anchorText": "a wax-like organic substance formed by the anaerobic bacterial hydrolysis of fat",
+    "thumbnailURL": "https://upload.wikimedia.org/wikipedia/commons/e/ee/Otzi-Quinson.jpg",
+    "attribution": "Text from Wikipedia, CC BY-SA 4.0"
+  }
+]
