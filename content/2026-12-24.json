@@ -1,0 +1,84 @@
+[
+  {
+    "id": "63f28e2c-cd0d-4d8a-a030-84ffa2e0cc5b",
+    "date": "2026-12-24",
+    "format": "tf",
+    "question": "Any two flat shapes of equal area can be cut into finitely many pieces and rearranged into one another \u2014 and the same is always true for any two solid blocks of equal volume.",
+    "choices": [
+      "True",
+      "False"
+    ],
+    "correctIndex": 1,
+    "articleTitle": "Dehn invariant",
+    "articleURL": "https://en.wikipedia.org/wiki/Dehn_invariant",
+    "anchorText": "certain polyhedra with equal volume cannot be dissected into each other",
+    "thumbnailURL": null,
+    "attribution": "Text from Wikipedia, CC BY-SA 4.0"
+  },
+  {
+    "id": "c067b30f-f575-413a-93f0-282409b68256",
+    "date": "2026-12-24",
+    "format": "tf",
+    "question": "By the standard logic of scientific confirmation, the mere sight of a single green apple can count as evidence for the claim that all ravens are black.",
+    "choices": [
+      "True",
+      "False"
+    ],
+    "correctIndex": 0,
+    "articleTitle": "Raven paradox",
+    "articleURL": "https://en.wikipedia.org/wiki/Raven_paradox",
+    "anchorText": "provide evidence that all ravens are black",
+    "thumbnailURL": "https://upload.wikimedia.org/wikipedia/commons/5/51/Common_Raven_at_Bryce_Canyon_National_Park.jpg",
+    "attribution": "Text from Wikipedia, CC BY-SA 4.0"
+  },
+  {
+    "id": "9f1199bb-1b6d-4a72-a253-abad00e6bd4a",
+    "date": "2026-12-24",
+    "format": "two",
+    "question": "Two climbers start at sea level on opposite sides of a jagged mountain range, one on each profile. Can they always coordinate their climb so that they stand at exactly the same altitude at every instant while both reaching the summit?",
+    "choices": [
+      "No \u2014 on a bumpy enough range their altitudes must differ at some point",
+      "Yes \u2014 provided the range has only a finite number of peaks and valleys"
+    ],
+    "correctIndex": 1,
+    "articleTitle": "Mountain climbing problem",
+    "articleURL": "https://en.wikipedia.org/wiki/Mountain_climbing_problem",
+    "anchorText": "it is always possible to coordinate the climbers",
+    "thumbnailURL": null,
+    "attribution": "Text from Wikipedia, CC BY-SA 4.0"
+  },
+  {
+    "id": "63927020-482c-4d3c-8f61-4f6aa73c91f7",
+    "date": "2026-12-24",
+    "format": "tf",
+    "question": "Because carborane acids are the strongest acids known \u2014 around a million times stronger than concentrated sulfuric acid \u2014 they are also ferociously corrosive, instantly destroying almost any molecule they touch.",
+    "choices": [
+      "True",
+      "False"
+    ],
+    "correctIndex": 1,
+    "articleTitle": "Carborane acid",
+    "articleURL": "https://en.wikipedia.org/wiki/Carborane_acid",
+    "anchorText": "cleanly protonating weakly basic substances without further side reactions",
+    "thumbnailURL": "https://upload.wikimedia.org/wikipedia/commons/7/76/Carborane-acid-3D-balls.png",
+    "attribution": "Text from Wikipedia, CC BY-SA 4.0"
+  },
+  {
+    "id": "cc6d1a31-aa27-44d4-9904-2019a263dfa3",
+    "date": "2026-12-24",
+    "format": "four",
+    "question": "The parasitic nematode Myrmeconema neotropicum manipulates its tropical ant host in what bizarre way?",
+    "choices": [
+      "It swells the ant's abdomen bright red, mimicking a ripe berry",
+      "It drives the ant to climb high and lock its jaws onto a leaf",
+      "It forces the ant to leave the nest and drown itself in a stream",
+      "It makes the ant's body glow to lure insect-eating bats"
+    ],
+    "correctIndex": 0,
+    "articleTitle": "Myrmeconema neotropicum",
+    "articleURL": "https://en.wikipedia.org/wiki/Myrmeconema_neotropicum",
+    "anchorText": "The infected ant then travels outside and mimics small red berries",
+    "thumbnailURL": "https://upload.wikimedia.org/wikipedia/commons/f/f4/Cephalotes_atratus_infected_with_Myrmeconema_neotropicum.tif",
+    "attribution": "Text from Wikipedia, CC BY-SA 4.0"
+  }
+]
