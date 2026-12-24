@@ -1,0 +1,158 @@
+[
+  {
+    "id": "926a9b74-01d2-4f57-b480-bf87453e5757",
+    "date": "2026-12-25",
+    "format": "tf",
+    "question": "It is possible to draw a single curve that never crosses itself and yet occupies a positive, nonzero area of the plane.",
+    "choices": [
+      "True",
+      "False"
+    ],
+    "correctIndex": 0,
+    "articleTitle": "Osgood curve",
+    "articleURL": "https://en.wikipedia.org/wiki/Osgood_curve",
+    "anchorText": "a non-self-intersecting curve that has positive area",
+    "thumbnailURL": null,
+    "attribution": "Text from Wikipedia, CC BY-SA 4.0"
+  },
+  {
+    "id": "90d43379-27d5-4064-82b0-efc4623e903d",
+    "date": "2026-12-25",
+    "format": "tf",
+    "question": "Among the prime numbers, those that are one more than a multiple of four and those that are one less than a multiple of four stay almost perfectly balanced in number, with neither kind persistently running ahead as you count upward.",
+    "choices": [
+      "True",
+      "False"
+    ],
+    "correctIndex": 1,
+    "articleTitle": "Chebyshev's bias",
+    "articleURL": "https://en.wikipedia.org/wiki/Chebyshev%27s_bias",
+    "anchorText": "This, however, is not supported by numerical evidence",
+    "thumbnailURL": null,
+    "attribution": "Text from Wikipedia, CC BY-SA 4.0"
+  },
+  {
+    "id": "c50b0a09-dd6a-488b-b67c-3144e3b5a815",
+    "date": "2026-12-25",
+    "format": "four",
+    "question": "A '3-by-3 magic square of squares' would be a grid of nine different square numbers whose every row, column and diagonal add to the same total. What is the status of actually building one?",
+    "choices": [
+      "Leonhard Euler constructed the first working example back in the 1700s",
+      "It is a famous unsolved problem \u2014 nobody knows whether one can exist",
+      "Mathematicians proved in the 1800s that building one is impossible",
+      "It is easy \u2014 schoolchildren build them by trial and error"
+    ],
+    "correctIndex": 1,
+    "articleTitle": "Magic square of squares",
+    "articleURL": "https://en.wikipedia.org/wiki/Magic_square_of_squares",
+    "anchorText": "an unsolved problem in mathematics which asks whether it is possible to construct a three-by-three magic square",
+    "thumbnailURL": null,
+    "attribution": "Text from Wikipedia, CC BY-SA 4.0"
+  },
+  {
+    "id": "43a51be6-a8d3-4600-b155-efcd0454e37b",
+    "date": "2026-12-25",
+    "format": "four",
+    "question": "You cut a flat equilateral triangle into straight-edged pieces and rearrange them into a perfect square. What is the fewest pieces known to make this work?",
+    "choices": [
+      "Two",
+      "Three",
+      "Four",
+      "It cannot be done with any finite number of pieces"
+    ],
+    "correctIndex": 2,
+    "articleTitle": "Dissection puzzle",
+    "articleURL": "https://en.wikipedia.org/wiki/Dissection_puzzle",
+    "anchorText": "C.W. McElroy submitted the four-piece solution",
+    "thumbnailURL": null,
+    "attribution": "Text from Wikipedia, CC BY-SA 4.0"
+  },
+  {
+    "id": "b1ed3bc5-bbec-4eb7-839c-f2894099c165",
+    "date": "2026-12-25",
+    "format": "four",
+    "question": "Convinced that yellow fever was not contagious, trainee doctor Stubbins Ffirth tried to prove it in the early 1800s. What did he do to himself?",
+    "choices": [
+      "Cut his own arms and rubbed infected patients' vomit into the wounds",
+      "Let mosquitoes that had bitten the sick feed freely on his skin",
+      "Slept for weeks in the unwashed bedding of men who had died of the fever",
+      "Drank only water drawn from wells beside the crowded fever hospital"
+    ],
+    "correctIndex": 0,
+    "articleTitle": "Stubbins Ffirth",
+    "articleURL": "https://en.wikipedia.org/wiki/Stubbins_Ffirth",
+    "anchorText": "making incisions on his arms and smearing infected vomit into the cuts",
+    "thumbnailURL": "https://upload.wikimedia.org/wikipedia/commons/5/54/A_treatise_on_malignant_fever_-_with_an_attempt_to_prove_its_non-contagious_nature_%28IA_2554015R.nlm.nih.gov%29.pdf",
+    "attribution": "Text from Wikipedia, CC BY-SA 4.0"
+  },
+  {
+    "id": "990af457-c5f5-4a72-9e2a-723ac1d672eb",
+    "date": "2026-12-25",
+    "format": "four",
+    "question": "Peruvian medical student Daniel Carri\u00f3n is honoured as a national hero of medicine. Why?",
+    "choices": [
+      "He discovered a new vaccine after secretly testing it first on his own young children and household staff",
+      "He had himself injected with a patient's diseased blood to study the illness, and it killed him",
+      "He traced a deadly cholera outbreak to a single contaminated public well",
+      "He carried out the first successful blood transfusion between two strangers"
+    ],
+    "correctIndex": 1,
+    "articleTitle": "Daniel Alcides Carri\u00f3n",
+    "articleURL": "https://en.wikipedia.org/wiki/Daniel_Alcides_Carri%C3%B3n",
+    "anchorText": "inoculated by close friends with blood which had been taken from a wart",
+    "thumbnailURL": "https://upload.wikimedia.org/wikipedia/commons/9/99/Daniel_Alcides_Carr%C3%ADon_Garc%C3%ADa.jpg",
+    "attribution": "Text from Wikipedia, CC BY-SA 4.0"
+  },
+  {
+    "id": "9ce68b90-a08e-416b-9212-24380e5a5824",
+    "date": "2026-12-25",
+    "format": "tf",
+    "question": "Because of a genetic difference between people, one and the same compound smells strongly of stale urine to some, smells pleasantly of vanilla to others, and smells of nothing at all to the rest.",
+    "choices": [
+      "True",
+      "False"
+    ],
+    "correctIndex": 0,
+    "articleTitle": "Androstenone",
+    "articleURL": "https://en.wikipedia.org/wiki/Androstenone",
+    "anchorText": "an unpleasant, sweaty, urinous smell, a woody smell, or even a pleasant floral smell",
+    "thumbnailURL": null,
+    "attribution": "Text from Wikipedia, CC BY-SA 4.0"
+  },
+  {
+    "id": "3cf351a4-cadb-40af-8fce-9ab8159159a5",
+    "date": "2026-12-25",
+    "format": "four",
+    "question": "In the early 1900s the con artist Cassie Chadwick swindled American banks out of millions by secretly claiming to be the illegitimate daughter and heiress of which man?",
+    "choices": [
+      "Steel magnate Andrew Carnegie",
+      "Tycoon John D. Rockefeller",
+      "Financier John Pierpont Morgan",
+      "Railroad baron Cornelius Vanderbilt"
+    ],
+    "correctIndex": 0,
+    "articleTitle": "Cassie Chadwick",
+    "articleURL": "https://en.wikipedia.org/wiki/Cassie_Chadwick",
+    "anchorText": "an illegitimate daughter and heiress of the Scottish-American industrialist Andrew Carnegie",
+    "thumbnailURL": "https://upload.wikimedia.org/wikipedia/commons/f/ff/Chadwick-elizabeth-bigley-1904.jpg",
+    "attribution": "Text from Wikipedia, CC BY-SA 4.0"
+  },
+  {
+    "id": "5627b747-3629-48f8-b583-4fb5d474627f",
+    "date": "2026-12-25",
+    "format": "four",
+    "question": "Australia's most famous literary hoax, the 'Ern Malley affair' of 1943, revolved around what?",
+    "choices": [
+      "A best-selling novel secretly written by a large committee of anonymous ghostwriters",
+      "A celebrated war memoir later found to be copied from an obscure diary",
+      "A living poet who faked his own death to drive up the price of his books",
+      "A fake poet whose entire life story and body of work were invented in a single day"
+    ],
+    "correctIndex": 3,
+    "articleTitle": "Ern Malley hoax",
+    "articleURL": "https://en.wikipedia.org/wiki/Ern_Malley_hoax",
+    "anchorText": "whose biography and body of work were created in one day",
+    "thumbnailURL": "https://upload.wikimedia.org/wikipedia/commons/1/1f/Ern_Malley.jpg",
+    "attribution": "Text from Wikipedia, CC BY-SA 4.0"
+  }
+]
