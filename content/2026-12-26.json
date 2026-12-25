@@ -1,0 +1,120 @@
+[
+  {
+    "id": "4001b4d2-f312-4818-b27d-e6c324358bab",
+    "date": "2026-12-26",
+    "format": "tf",
+    "question": "The largest meteorite ever found in the United States still rests at the bottom of the deep crater it blasted when it slammed into what is now Oregon.",
+    "choices": [
+      "True",
+      "False"
+    ],
+    "correctIndex": 1,
+    "articleTitle": "Willamette Meteorite",
+    "articleURL": "https://en.wikipedia.org/wiki/Willamette_Meteorite",
+    "anchorText": "There was no impact crater at the discovery site",
+    "thumbnailURL": "https://upload.wikimedia.org/wikipedia/commons/8/84/At_American_Museum_of_Natural_History_2024_005.jpg",
+    "attribution": "Text from Wikipedia, CC BY-SA 4.0"
+  },
+  {
+    "id": "ba45bd50-ab6b-46a8-a2bb-67ea28067255",
+    "date": "2026-12-26",
+    "format": "tf",
+    "question": "To challenge the new theory that germs cause disease, a 19th-century scientist deliberately swallowed a flask of broth laced with live cholera bacteria in front of witnesses \u2014 and lived.",
+    "choices": [
+      "True",
+      "False"
+    ],
+    "correctIndex": 0,
+    "articleTitle": "Max Joseph von Pettenkofer",
+    "articleURL": "https://en.wikipedia.org/wiki/Max_Joseph_von_Pettenkofer",
+    "anchorText": "He consumed the bouillon in a self-test in the presence of several witnesses",
+    "thumbnailURL": "https://upload.wikimedia.org/wikipedia/commons/c/c3/Max_von_Pettenkofer5.jpg",
+    "attribution": "Text from Wikipedia, CC BY-SA 4.0"
+  },
+  {
+    "id": "b369be16-d180-47e0-939d-6186ec0abfc2",
+    "date": "2026-12-26",
+    "format": "four",
+    "question": "Santorio Santorio, often called the father of experimental physiology, spent about thirty years on one experiment with himself as the subject. What did it involve?",
+    "choices": [
+      "Taking a tiny daily dose of every poison he could obtain to build up immunity",
+      "Weighing himself and all his food and waste for decades",
+      "Eating only bread for a year",
+      "Holding his breath longer and longer to chart his own pulse"
+    ],
+    "correctIndex": 1,
+    "articleTitle": "Santorio Santorio",
+    "articleURL": "https://en.wikipedia.org/wiki/Santorio_Santorio",
+    "anchorText": "Santorio used a chair-device to weigh himself and everything he ate and drank",
+    "thumbnailURL": "https://upload.wikimedia.org/wikipedia/commons/6/65/Sanctorius.jpg",
+    "attribution": "Text from Wikipedia, CC BY-SA 4.0"
+  },
+  {
+    "id": "29f72aaf-1ec0-41a7-bc3c-52418b9c36d5",
+    "date": "2026-12-26",
+    "format": "tf",
+    "question": "An 18th-century English doctor died after months of testing severe diets on his own body, by the end living on little more than honey puddings and Cheshire cheese.",
+    "choices": [
+      "True",
+      "False"
+    ],
+    "correctIndex": 0,
+    "articleTitle": "William Stark (physician)",
+    "articleURL": "https://en.wikipedia.org/wiki/William_Stark_(physician)",
+    "anchorText": "died after only eight months whilst living exclusively on honey puddings and Cheshire cheese",
+    "thumbnailURL": null,
+    "attribution": "Text from Wikipedia, CC BY-SA 4.0"
+  },
+  {
+    "id": "6ab532cd-a8fa-45ed-b606-7fbe8b937b37",
+    "date": "2026-12-26",
+    "format": "four",
+    "question": "Pyura chilensis is a Chilean seafood delicacy that looks exactly like a lump of rough rock \u2014 yet it is a living animal. What is odd about its blood?",
+    "choices": [
+      "It runs clear, and is loaded with the rare metal vanadium",
+      "It is bright blue, carrying oxygen with copper instead of iron",
+      "It is green and lets the animal survive being frozen solid",
+      "It glows faintly when the animal is cut open in the dark"
+    ],
+    "correctIndex": 0,
+    "articleTitle": "Pyura chilensis",
+    "articleURL": "https://en.wikipedia.org/wiki/Pyura_chilensis",
+    "anchorText": "Its blood is clear and can contain high concentrations of vanadium",
+    "thumbnailURL": "https://upload.wikimedia.org/wikipedia/commons/a/a7/Piure_sobre_un_ostion_y_machas.jpg",
+    "attribution": "Text from Wikipedia, CC BY-SA 4.0"
+  },
+  {
+    "id": "bed4464c-81df-491b-8b94-e9b2b069b45e",
+    "date": "2026-12-26",
+    "format": "tf",
+    "question": "The swell shark puffs itself up to deter predators by gulping down air at the sea surface, exactly the way a pufferfish does.",
+    "choices": [
+      "True",
+      "False"
+    ],
+    "correctIndex": 1,
+    "articleTitle": "Swell shark",
+    "articleURL": "https://en.wikipedia.org/wiki/Swell_shark",
+    "anchorText": "expand to approximately double its regular size by swallowing water",
+    "thumbnailURL": "https://upload.wikimedia.org/wikipedia/commons/3/33/Swell_Shark%2C_San_Clemente_Island%2C_California.jpg",
+    "attribution": "Text from Wikipedia, CC BY-SA 4.0"
+  },
+  {
+    "id": "3ab7a9db-911b-4605-81e6-dfb4ed3b9f6d",
+    "date": "2026-12-26",
+    "format": "four",
+    "question": "In 1970 an Australian farmer declared his farm an independent country \u2014 the 'Hutt River Province' \u2014 and it endured for about 50 years. What triggered the secession?",
+    "choices": [
+      "The compulsory seizure of his farmland to build a new highway",
+      "A harsh new tax aimed at small family farms",
+      "A government cap on how much wheat his farm could grow",
+      "A bitter feud with neighbours over shared water"
+    ],
+    "correctIndex": 2,
+    "articleTitle": "Principality of Hutt River",
+    "articleURL": "https://en.wikipedia.org/wiki/Principality_of_Hutt_River",
+    "anchorText": "his dispute with the authorities concerning wheat production quotas",
+    "thumbnailURL": null,
+    "attribution": "Text from Wikipedia, CC BY-SA 4.0"
+  }
+]
