@@ -1,0 +1,154 @@
+[
+  {
+    "id": "43ebf9fb-a87e-4456-aa95-8428d334f670",
+    "date": "2026-12-28",
+    "format": "four",
+    "question": "Fomalhaut b, once celebrated as one of the first exoplanets ever directly photographed, later stunned astronomers. What did it turn out to be?",
+    "choices": [
+      "An expanding cloud of dust from a collision, not a planet at all",
+      "A faint, far-off background galaxy that merely looked like a nearby planet",
+      "A dim second star circling Fomalhaut",
+      "A large comet plunging toward the star"
+    ],
+    "correctIndex": 0,
+    "articleTitle": "Fomalhaut b",
+    "articleURL": "https://en.wikipedia.org/wiki/Fomalhaut_b",
+    "anchorText": "is not a massive planet but rather a dust cloud resulting from a collision",
+    "thumbnailURL": "https://upload.wikimedia.org/wikipedia/commons/3/3b/Compass_Image_of_Model_of_Fomalhaut_b_Dust_Cloud_%282020-09-4627%29.png",
+    "attribution": "Text from Wikipedia, CC BY-SA 4.0"
+  },
+  {
+    "id": "61a65dbd-f0bf-4fa2-a131-c19e4d3459c0",
+    "date": "2026-12-28",
+    "format": "four",
+    "question": "The outer-Solar-System body Chiron holds a distinction shared by no other known comet. What is it?",
+    "choices": [
+      "It sports two separate tails instead of the usual single one",
+      "It shines with its own faint light",
+      "It has a ring system, like a miniature Saturn",
+      "It travels around the Sun backwards"
+    ],
+    "correctIndex": 2,
+    "articleTitle": "2060 Chiron",
+    "articleURL": "https://en.wikipedia.org/wiki/2060_Chiron",
+    "anchorText": "the only known comet to do so",
+    "thumbnailURL": "https://upload.wikimedia.org/wikipedia/commons/9/94/2060_Chiron.jpg",
+    "attribution": "Text from Wikipedia, CC BY-SA 4.0"
+  },
+  {
+    "id": "44b60e26-37a7-4f12-9ea8-ccd2ff252016",
+    "date": "2026-12-28",
+    "format": "four",
+    "question": "Every 27 years the bright star Epsilon Aurigae fades for almost two years. What is thought to pass in front of it?",
+    "choices": [
+      "An immense, slowly passing swarm of icy comets and debris",
+      "A second, brighter star",
+      "A cloud of gas the star itself threw off",
+      "A disk of dark dust around a hidden companion"
+    ],
+    "correctIndex": 3,
+    "articleTitle": "Epsilon Aurigae",
+    "articleURL": "https://en.wikipedia.org/wiki/Epsilon_Aurigae",
+    "anchorText": "a huge dark disk orbiting an unknown object",
+    "thumbnailURL": null,
+    "attribution": "Text from Wikipedia, CC BY-SA 4.0"
+  },
+  {
+    "id": "549f3f5c-914d-4edd-95b6-eb82988d602d",
+    "date": "2026-12-28",
+    "format": "tf",
+    "question": "When NASA deliberately crashed a spacecraft into the little asteroid Dimorphos, the impact gave the asteroid a long, comet-like tail.",
+    "choices": [
+      "True",
+      "False"
+    ],
+    "correctIndex": 0,
+    "articleTitle": "Dimorphos",
+    "articleURL": "https://en.wikipedia.org/wiki/Dimorphos",
+    "anchorText": "producing an extended tail that pointed away from the Sun",
+    "thumbnailURL": null,
+    "attribution": "Text from Wikipedia, CC BY-SA 4.0"
+  },
+  {
+    "id": "4c472dc1-1671-4f24-b36f-aed3851c9ffc",
+    "date": "2026-12-28",
+    "format": "tf",
+    "question": "The asteroid Bennu is so loosely packed that NASA's sample-collecting spacecraft would have sunk into its surface if it had not immediately fired its thrusters to back away.",
+    "choices": [
+      "True",
+      "False"
+    ],
+    "correctIndex": 0,
+    "articleTitle": "101955 Bennu",
+    "articleURL": "https://en.wikipedia.org/wiki/101955_Bennu",
+    "anchorText": "The spacecraft would have sunk into Bennu had it not fired its thrusters",
+    "thumbnailURL": "https://upload.wikimedia.org/wikipedia/commons/8/8d/Bennu_mosaic_OSIRIS-REx_%28square%29.png",
+    "attribution": "Text from Wikipedia, CC BY-SA 4.0"
+  },
+  {
+    "id": "7269d9f7-43e9-4917-bdce-f9eb3f5699e8",
+    "date": "2026-12-28",
+    "format": "tf",
+    "question": "There is a wild goose whose cooked flesh can be poisonous, even deadly, to the person who eats it.",
+    "choices": [
+      "True",
+      "False"
+    ],
+    "correctIndex": 0,
+    "articleTitle": "Spur-winged goose",
+    "articleURL": "https://en.wikipedia.org/wiki/Spur-winged_goose",
+    "anchorText": "includes significant quantities of blister beetles are poisonous",
+    "thumbnailURL": "https://upload.wikimedia.org/wikipedia/commons/6/68/Spur-winged_goose_%28Plectropterus_gambensis%29.jpg",
+    "attribution": "Text from Wikipedia, CC BY-SA 4.0"
+  },
+  {
+    "id": "6e55e5a9-2412-4eaf-9472-34c8bf9f627c",
+    "date": "2026-12-28",
+    "format": "four",
+    "question": "Carnivorous plants are famous for catching insects. The corkscrew plant Genlisea instead specialises in catching what, and where?",
+    "choices": [
+      "Pollen grains that blow onto its sticky, glistening flowers",
+      "Small fish fry in the shallow water it grows in",
+      "Earthworms, speared on its roots",
+      "Tiny protozoa, caught in trap-leaves underground"
+    ],
+    "correctIndex": 3,
+    "articleTitle": "Genlisea",
+    "articleURL": "https://en.wikipedia.org/wiki/Genlisea",
+    "anchorText": "attract, trap and digest minute microfauna, particularly protozoans",
+    "thumbnailURL": "https://upload.wikimedia.org/wikipedia/commons/f/fc/Genlisea_violacea_giant.jpg",
+    "attribution": "Text from Wikipedia, CC BY-SA 4.0"
+  },
+  {
+    "id": "952bbf67-62fd-4145-9263-537b24fee855",
+    "date": "2026-12-28",
+    "format": "tf",
+    "question": "The Aztec 'floating gardens' known as chinampas were farm plots that genuinely floated on the surface of the lakes.",
+    "choices": [
+      "True",
+      "False"
+    ],
+    "correctIndex": 1,
+    "articleTitle": "Chinampa",
+    "articleURL": "https://en.wikipedia.org/wiki/Chinampa",
+    "anchorText": "chinampas did not float but are artificial islands",
+    "thumbnailURL": "https://upload.wikimedia.org/wikipedia/commons/7/7e/Camas_chinampas.jpg",
+    "attribution": "Text from Wikipedia, CC BY-SA 4.0"
+  },
+  {
+    "id": "f0d26c96-3eb4-43d7-8b63-080484cc1f9a",
+    "date": "2026-12-28",
+    "format": "tf",
+    "question": "The bridge that still holds the record for the longest cantilever span in the world collapsed twice while it was being built.",
+    "choices": [
+      "True",
+      "False"
+    ],
+    "correctIndex": 0,
+    "articleTitle": "Quebec Bridge",
+    "articleURL": "https://en.wikipedia.org/wiki/Quebec_Bridge",
+    "anchorText": "The project failed twice during its construction",
+    "thumbnailURL": "https://upload.wikimedia.org/wikipedia/commons/7/74/Pont_de_Qu%C3%A9bec_2026.jpg",
+    "attribution": "Text from Wikipedia, CC BY-SA 4.0"
+  }
+]
