@@ -1,0 +1,104 @@
+[
+  {
+    "id": "6ca3651b-6ee7-4fff-8f95-1b73caf3badd",
+    "date": "2026-12-29",
+    "format": "four",
+    "question": "Swordfish have a special organ, rare among fish, that does something surprising. What does it do?",
+    "choices": [
+      "Generates a disorienting electric field around the head",
+      "Warms their eyes and brain above the surrounding sea temperature",
+      "Produces its own light to lure prey in the dark depths of the ocean",
+      "Stores oxygen so they can stop breathing for hours"
+    ],
+    "correctIndex": 1,
+    "articleTitle": "Swordfish",
+    "articleURL": "https://en.wikipedia.org/wiki/Swordfish",
+    "anchorText": "heater cells which function to heat their eyes and",
+    "thumbnailURL": "https://upload.wikimedia.org/wikipedia/commons/5/5b/Xiphias_gladius_Linnaeus%2C_1758_2599925021.jpg",
+    "attribution": "Text from Wikipedia, CC BY-SA 4.0"
+  },
+  {
+    "id": "0e89b05f-5c59-4bd1-8ac7-8e9aa1efad46",
+    "date": "2026-12-29",
+    "format": "four",
+    "question": "The Mexican mole lizard looks like a fat pink earthworm, but it is a reptile. What is unusual about its legs?",
+    "choices": [
+      "It has only two back legs and no front legs whatsoever",
+      "It has four tiny legs, each ending in a single claw",
+      "It has no legs whatsoever, exactly like a snake",
+      "It has two clawed front legs and no back legs at all"
+    ],
+    "correctIndex": 3,
+    "articleTitle": "Mexican mole lizard",
+    "articleURL": "https://en.wikipedia.org/wiki/Mexican_mole_lizard",
+    "anchorText": "the hind legs are absent, only having vestigial bones",
+    "thumbnailURL": "https://upload.wikimedia.org/wikipedia/commons/f/f2/Bipes_biporus1.jpg",
+    "attribution": "Text from Wikipedia, CC BY-SA 4.0"
+  },
+  {
+    "id": "3cd2bc62-2cdf-412d-8a8f-aae421fc7c05",
+    "date": "2026-12-29",
+    "format": "tf",
+    "question": "There is a turtle that gets rid of most of its bodily waste (urea) by secreting it out through its mouth, rather than by urinating.",
+    "choices": [
+      "True",
+      "False"
+    ],
+    "correctIndex": 0,
+    "articleTitle": "Chinese softshell turtle",
+    "articleURL": "https://en.wikipedia.org/wiki/Chinese_softshell_turtle",
+    "anchorText": "allows it to secrete urea from their mouths",
+    "thumbnailURL": "https://upload.wikimedia.org/wikipedia/commons/2/23/DSC09767_-_Chinese_Softshell_Turtle_%2837081082331%29.jpg",
+    "attribution": "Text from Wikipedia, CC BY-SA 4.0"
+  },
+  {
+    "id": "101a97c0-0b4b-4631-8d92-7af90c3635e6",
+    "date": "2026-12-29",
+    "format": "tf",
+    "question": "The phylloxera epidemic that nearly wiped out Europe's vineyards in the 1800s was finally stopped by spraying a newly invented chemical insecticide.",
+    "choices": [
+      "True",
+      "False"
+    ],
+    "correctIndex": 1,
+    "articleTitle": "Great French Wine Blight",
+    "articleURL": "https://en.wikipedia.org/wiki/Great_French_Wine_Blight",
+    "anchorText": "grafted to the resistant American rootstock",
+    "thumbnailURL": "https://upload.wikimedia.org/wikipedia/commons/a/a8/Phylloxera_cartoon.png",
+    "attribution": "Text from Wikipedia, CC BY-SA 4.0"
+  },
+  {
+    "id": "fc1c144f-33a4-439c-a190-69362f7239c6",
+    "date": "2026-12-29",
+    "format": "four",
+    "question": "Mount Nyiragongo's eruptions are far deadlier than those of most volcanoes. Why?",
+    "choices": [
+      "Its lava is so fluid it has poured downhill faster than any lava on record",
+      "It gives no warning tremors at all before it erupts",
+      "Its towering ash clouds are laced with an unusually poisonous and lethal gas",
+      "Its lava burns far hotter than that of any other volcano"
+    ],
+    "correctIndex": 0,
+    "articleTitle": "Mount Nyiragongo",
+    "articleURL": "https://en.wikipedia.org/wiki/Mount_Nyiragongo",
+    "anchorText": "the fastest lava flow recorded to date",
+    "thumbnailURL": "https://upload.wikimedia.org/wikipedia/commons/1/13/An_aerial_view_of_the_towering_volcanic_peak_of_Mt._Nyiragongo.jpg",
+    "attribution": "Text from Wikipedia, CC BY-SA 4.0"
+  },
+  {
+    "id": "455b4ee2-2759-430f-99c3-dc19e3016b57",
+    "date": "2026-12-29",
+    "format": "tf",
+    "question": "There is a small piece of Russian territory that lies completely surrounded by Belarus, with no land link back to Russia.",
+    "choices": [
+      "True",
+      "False"
+    ],
+    "correctIndex": 0,
+    "articleTitle": "Sankovo-Medvezhye",
+    "articleURL": "https://en.wikipedia.org/wiki/Sankovo-Medvezhye",
+    "anchorText": "Russian exclave surrounded by Belarus",
+    "thumbnailURL": "https://upload.wikimedia.org/wikipedia/commons/f/f0/Sankovo-Medvezhye_map.png",
+    "attribution": "Text from Wikipedia, CC BY-SA 4.0"
+  }
+]
