@@ -1,0 +1,106 @@
+[
+  {
+    "id": "aa9ca903-5216-405d-96be-79f18929e547",
+    "date": "2026-12-30",
+    "format": "tf",
+    "question": "The fedora, now thought of as a classic men's hat, was first popularized as women's fashion and became a symbol of the women's rights movement.",
+    "choices": [
+      "True",
+      "False"
+    ],
+    "correctIndex": 0,
+    "articleTitle": "Fedora",
+    "articleURL": "https://en.wikipedia.org/wiki/Fedora",
+    "anchorText": "Sarah Bernhardt popularized the fedora for a female wearer",
+    "thumbnailURL": "https://upload.wikimedia.org/wikipedia/commons/9/93/A_fedora_hat%2C_made_by_Borsalino.jpg",
+    "attribution": "Text from Wikipedia, CC BY-SA 4.0"
+  },
+  {
+    "id": "08012e19-adbe-4e63-b76c-e0117eb11619",
+    "date": "2026-12-30",
+    "format": "four",
+    "question": "The Adlam alphabet, now used by millions of people to write the Fulani language across West Africa, was created by whom?",
+    "choices": [
+      "French colonial missionaries in the 1800s",
+      "A medieval Islamic scholar in Timbuktu",
+      "A committee of linguists assembled by the African Union",
+      "Two brothers who invented it as teenagers in the 1980s"
+    ],
+    "correctIndex": 3,
+    "articleTitle": "Adlam script",
+    "articleURL": "https://en.wikipedia.org/wiki/Adlam_script",
+    "anchorText": "brothers Ibrahima and Abdoulaye Barry devised the alphabetic script",
+    "thumbnailURL": null,
+    "attribution": "Text from Wikipedia, CC BY-SA 4.0"
+  },
+  {
+    "id": "ee6a4fbc-a229-4152-a793-4a98c2b162b6",
+    "date": "2026-12-30",
+    "format": "four",
+    "question": "The first commercially successful colour photography process, Autochrome, produced its colours using a layer of what?",
+    "choices": [
+      "Dyed grains of potato starch",
+      "Three stacked sheets of coloured tinted gelatin",
+      "Powdered coloured glass",
+      "Microscopic threads of dyed silk"
+    ],
+    "correctIndex": 0,
+    "articleTitle": "Autochrome Lumi\u00e8re",
+    "articleURL": "https://en.wikipedia.org/wiki/Autochrome_Lumi%C3%A8re",
+    "anchorText": "a random mosaic of microscopic grains of potato starch",
+    "thumbnailURL": "https://upload.wikimedia.org/wikipedia/commons/e/e2/1926_Sir_Sigmund_and_Eva_Maria_Warburg.jpg",
+    "attribution": "Text from Wikipedia, CC BY-SA 4.0"
+  },
+  {
+    "id": "4b8326af-6986-445f-a6e3-82720c4d2d70",
+    "date": "2026-12-30",
+    "format": "four",
+    "question": "In 18th-century landscape gardens, a feature called a 'ha-ha' was built to do what?",
+    "choices": [
+      "Carry rainwater away into a concealed underground cistern",
+      "Produce a startling echo to amuse guests",
+      "Amplify music across the grounds during concerts",
+      "Keep livestock out while remaining invisible to the eye"
+    ],
+    "correctIndex": 3,
+    "articleTitle": "Ha-ha",
+    "articleURL": "https://en.wikipedia.org/wiki/Ha-ha",
+    "anchorText": "preserving an uninterrupted view of the landscape beyond",
+    "thumbnailURL": "https://upload.wikimedia.org/wikipedia/commons/e/eb/Ha_ha_wall_diagram.jpg",
+    "attribution": "Text from Wikipedia, CC BY-SA 4.0"
+  },
+  {
+    "id": "f74d9e96-2e5b-490d-8e4f-518bd47c4689",
+    "date": "2026-12-30",
+    "format": "tf",
+    "question": "In parts of Ireland there are lakes that regularly vanish \u2014 draining away underground in summer and refilling again in winter.",
+    "choices": [
+      "True",
+      "False"
+    ],
+    "correctIndex": 0,
+    "articleTitle": "Turlough (lake)",
+    "articleURL": "https://en.wikipedia.org/wiki/Turlough_(lake)",
+    "anchorText": "the water drains away underground through cracks in the karstic limestone",
+    "thumbnailURL": "https://upload.wikimedia.org/wikipedia/commons/b/b5/Carran_Turlough.jpg",
+    "attribution": "Text from Wikipedia, CC BY-SA 4.0"
+  },
+  {
+    "id": "0bee0fb7-5ada-4be3-a665-e43a9e42c25f",
+    "date": "2026-12-30",
+    "format": "four",
+    "question": "Holes bored by marine clams partway up the marble columns of an ancient Roman market near Naples revealed what surprising fact?",
+    "choices": [
+      "The sea level across the entire world had permanently fallen lower",
+      "The ground slowly sank beneath the sea and later rose again",
+      "A tsunami once briefly flooded the city",
+      "The columns were quarried from an ancient seabed"
+    ],
+    "correctIndex": 1,
+    "articleTitle": "Macellum of Pozzuoli",
+    "articleURL": "https://en.wikipedia.org/wiki/Macellum_of_Pozzuoli",
+    "anchorText": "these columns had remained upright over centuries while the site sank below sea level",
+    "thumbnailURL": "https://upload.wikimedia.org/wikipedia/commons/9/9e/Charles_Lyell_-_Pillars_of_Pozzuoli.jpg",
+    "attribution": "Text from Wikipedia, CC BY-SA 4.0"
+  }
+]
