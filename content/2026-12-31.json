@@ -1,0 +1,104 @@
+[
+  {
+    "id": "2a069de9-16e3-4821-bfb9-ade1f2c7060b",
+    "date": "2026-12-31",
+    "format": "tf",
+    "question": "To prove that the disease pellagra came from a poor diet and was not contagious, a doctor injected himself, his own wife, and his assistant with blood drawn from pellagra patients.",
+    "choices": [
+      "True",
+      "False"
+    ],
+    "correctIndex": 0,
+    "articleTitle": "Joseph Goldberger",
+    "articleURL": "https://en.wikipedia.org/wiki/Joseph_Goldberger",
+    "anchorText": "including himself, his wife, and his assistant",
+    "thumbnailURL": "https://upload.wikimedia.org/wikipedia/commons/7/72/Joseph_Goldberger_01.jpg",
+    "attribution": "Text from Wikipedia, CC BY-SA 4.0"
+  },
+  {
+    "id": "eec73ef2-8425-4267-8e30-97e34f3bbffa",
+    "date": "2026-12-31",
+    "format": "four",
+    "question": "In the 1920s an American 'doctor' grew rich and nationally famous selling an operation he claimed cured male impotence. What did the surgery actually implant into patients?",
+    "choices": [
+      "The testicles of goats",
+      "Thin slices of monkey testicle tissue",
+      "A paste made from ground tiger bone",
+      "Sheep thyroid gland"
+    ],
+    "correctIndex": 0,
+    "articleTitle": "John R. Brinkley",
+    "articleURL": "https://en.wikipedia.org/wiki/John_R._Brinkley",
+    "anchorText": "xenotransplantation of goat testicles into humans",
+    "thumbnailURL": "https://upload.wikimedia.org/wikipedia/commons/6/61/Dr._John_R._Brinkley.jpg",
+    "attribution": "Text from Wikipedia, CC BY-SA 4.0"
+  },
+  {
+    "id": "2df68607-963c-488a-a12d-fb06239cb0c6",
+    "date": "2026-12-31",
+    "format": "four",
+    "question": "Long-term treatment with injectable gold compounds, once used for rheumatoid arthritis, can permanently change a patient's appearance. What happens?",
+    "choices": [
+      "The skin and the whites of the eyes take on a golden-yellow tint",
+      "The fingernails grow in streaked with a metallic sheen",
+      "The skin turns a lasting grey or slate-blue",
+      "The hair slowly turns coppery red"
+    ],
+    "correctIndex": 2,
+    "articleTitle": "Chrysiasis",
+    "articleURL": "https://en.wikipedia.org/wiki/Chrysiasis",
+    "anchorText": "uniformly gray, grayish purple, slate gray, or grayish blue",
+    "thumbnailURL": null,
+    "attribution": "Text from Wikipedia, CC BY-SA 4.0"
+  },
+  {
+    "id": "a1643b14-99a3-4254-a9a2-4ba127adaeb1",
+    "date": "2026-12-31",
+    "format": "four",
+    "question": "The compound 1-octen-3-ol gives mushrooms their characteristic smell. What is it also used for commercially?",
+    "choices": [
+      "Masking human scent to hide people from insects",
+      "Baiting traps that attract biting mosquitoes",
+      "Giving bottled truffle oil its aroma",
+      "Repelling moths from stored clothing"
+    ],
+    "correctIndex": 1,
+    "articleTitle": "1-Octen-3-ol",
+    "articleURL": "https://en.wikipedia.org/wiki/1-Octen-3-ol",
+    "anchorText": "it attracts biting insects such as mosquitoes",
+    "thumbnailURL": null,
+    "attribution": "Text from Wikipedia, CC BY-SA 4.0"
+  },
+  {
+    "id": "4c4c94ac-6dda-4929-b636-aafe9eb1b500",
+    "date": "2026-12-31",
+    "format": "tf",
+    "question": "Theobromine, the mild stimulant found in chocolate, is named for the element bromine, which the compound contains.",
+    "choices": [
+      "True",
+      "False"
+    ],
+    "correctIndex": 1,
+    "articleTitle": "Theobromine",
+    "articleURL": "https://en.wikipedia.org/wiki/Theobromine",
+    "anchorText": "the compound contains no bromine",
+    "thumbnailURL": null,
+    "attribution": "Text from Wikipedia, CC BY-SA 4.0"
+  },
+  {
+    "id": "000fd55f-6304-4f4f-8e8d-468105b5a204",
+    "date": "2026-12-31",
+    "format": "tf",
+    "question": "In the 1600s and 1700s, European aristocrats enjoyed a competitive sport that involved flinging live foxes high into the air with slings.",
+    "choices": [
+      "True",
+      "False"
+    ],
+    "correctIndex": 0,
+    "articleTitle": "Fox tossing",
+    "articleURL": "https://en.wikipedia.org/wiki/Fox_tossing",
+    "anchorText": "It involved throwing live foxes and other animals high into the air",
+    "thumbnailURL": "https://upload.wikimedia.org/wikipedia/commons/0/0d/Das_Fuchsprellen%2C_Hoflustbarkeit_aus_dem_vorigen_Jhd.jpg",
+    "attribution": "Text from Wikipedia, CC BY-SA 4.0"
+  }
+]
