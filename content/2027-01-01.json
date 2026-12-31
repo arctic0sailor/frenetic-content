@@ -1,0 +1,50 @@
+[
+  {
+    "id": "0f3f1cfd-059d-49e7-854a-75779b3ddcf6",
+    "date": "2027-01-01",
+    "format": "tf",
+    "question": "After the Roman emperor Nero died, several impostors appeared claiming to be him, each gathering followers who believed he was still alive.",
+    "choices": [
+      "True",
+      "False"
+    ],
+    "correctIndex": 0,
+    "articleTitle": "Pseudo-Nero",
+    "articleURL": "https://en.wikipedia.org/wiki/Pseudo-Nero",
+    "anchorText": "various Nero impostors appeared between the autumn of",
+    "thumbnailURL": "https://upload.wikimedia.org/wikipedia/commons/e/e6/Nero_Rome.jpg",
+    "attribution": "Text from Wikipedia, CC BY-SA 4.0"
+  },
+  {
+    "id": "dadffede-900f-4655-9d36-d1623b0b8c1a",
+    "date": "2027-01-01",
+    "format": "tf",
+    "question": "There is a microbe that can survive and reproduce at the temperature autoclaves use to sterilize equipment \u2014 a heat once assumed to kill absolutely all life.",
+    "choices": [
+      "True",
+      "False"
+    ],
+    "correctIndex": 0,
+    "articleTitle": "Strain 121",
+    "articleURL": "https://en.wikipedia.org/wiki/Strain_121",
+    "anchorText": "a fifteen-minute exposure to autoclave temperatures was believed to kill all living organisms",
+    "thumbnailURL": null,
+    "attribution": "Text from Wikipedia, CC BY-SA 4.0"
+  },
+  {
+    "id": "ee7cd4dc-f738-47df-8b80-fbc8d6f48aa0",
+    "date": "2027-01-01",
+    "format": "tf",
+    "question": "The tsetse fly does not lay eggs the way most insects do \u2014 it grows a single larva inside its body, nourishes it with a kind of 'milk,' and gives birth to live young.",
+    "choices": [
+      "True",
+      "False"
+    ],
+    "correctIndex": 0,
+    "articleTitle": "Tsetse fly",
+    "articleURL": "https://en.wikipedia.org/wiki/Tsetse_fly",
+    "anchorText": "the female feeds the developing offspring with a milky substance",
+    "thumbnailURL": "https://upload.wikimedia.org/wikipedia/commons/b/be/Glossina-morsitans.jpg",
+    "attribution": "Text from Wikipedia, CC BY-SA 4.0"
+  }
+]
